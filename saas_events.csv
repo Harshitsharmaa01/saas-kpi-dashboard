@@ -1,0 +1,2537 @@
+event_id,tenant_id,event_type,event_date,plan,channel,mrr
+1168,T0224,signup,2025-09-01,Growth,Direct,199
+234,T0057,signup,2025-09-02,Scale,Direct,599
+1914,T0369,signup,2025-09-02,Growth,Paid Search,199
+1970,T0382,signup,2025-09-02,Starter,Organic,49
+1971,T0382,onboarding_complete,2025-09-02,Starter,Organic,49
+136,T0033,signup,2025-09-03,Starter,Direct,49
+1096,T0208,signup,2025-09-03,Starter,Paid Search,49
+1909,T0366,signup,2025-09-03,Starter,Paid Search,49
+1169,T0224,onboarding_complete,2025-09-04,Growth,Direct,199
+1222,T0233,signup,2025-09-04,Starter,Organic,49
+604,T0123,signup,2025-09-05,Starter,Organic,49
+605,T0123,onboarding_complete,2025-09-05,Starter,Organic,49
+1170,T0224,first_key_action,2025-09-05,Growth,Direct,199
+2085,T0403,signup,2025-09-05,Starter,Paid Search,49
+2086,T0403,onboarding_complete,2025-09-05,Starter,Paid Search,49
+997,T0186,signup,2025-09-06,Starter,Paid Search,49
+1399,T0270,signup,2025-09-06,Growth,Paid Search,199
+174,T0044,signup,2025-09-07,Starter,Direct,49
+998,T0186,onboarding_complete,2025-09-07,Starter,Paid Search,49
+1223,T0233,onboarding_complete,2025-09-07,Starter,Organic,49
+1400,T0270,onboarding_complete,2025-09-07,Growth,Paid Search,199
+2441,T0480,signup,2025-09-08,Starter,Organic,49
+999,T0186,first_key_action,2025-09-09,Starter,Paid Search,49
+1793,T0340,signup,2025-09-09,Starter,Organic,49
+2442,T0480,onboarding_complete,2025-09-09,Starter,Organic,49
+1094,T0207,signup,2025-09-10,Scale,Paid Search,599
+165,T0042,signup,2025-09-11,Scale,Organic,599
+166,T0042,onboarding_complete,2025-09-11,Scale,Organic,599
+152,T0040,signup,2025-09-12,Starter,Referral,49
+785,T0154,signup,2025-09-12,Starter,Referral,49
+1095,T0207,onboarding_complete,2025-09-12,Scale,Paid Search,599
+1171,T0224,feature_used,2025-09-12,Growth,Direct,199
+2104,T0411,signup,2025-09-12,Scale,Referral,599
+1993,T0388,signup,2025-09-13,Growth,Paid Search,199
+1994,T0388,onboarding_complete,2025-09-13,Growth,Paid Search,199
+153,T0040,onboarding_complete,2025-09-14,Starter,Referral,49
+1949,T0377,signup,2025-09-14,Scale,Paid Search,599
+167,T0042,first_key_action,2025-09-15,Scale,Organic,599
+786,T0154,onboarding_complete,2025-09-15,Starter,Referral,49
+952,T0178,signup,2025-09-15,Growth,Paid Search,199
+1893,T0360,signup,2025-09-15,Starter,Paid Search,49
+2105,T0411,onboarding_complete,2025-09-15,Scale,Referral,599
+115,T0026,signup,2025-09-16,Starter,Organic,49
+953,T0178,onboarding_complete,2025-09-16,Growth,Paid Search,199
+1000,T0186,feature_used,2025-09-16,Starter,Paid Search,49
+1053,T0196,signup,2025-09-16,Growth,Paid Search,199
+1995,T0388,first_key_action,2025-09-16,Growth,Paid Search,199
+154,T0040,first_key_action,2025-09-17,Starter,Referral,49
+125,T0030,signup,2025-09-18,Growth,Referral,199
+126,T0030,onboarding_complete,2025-09-18,Growth,Referral,199
+1637,T0307,signup,2025-09-18,Scale,Direct,599
+2177,T0429,signup,2025-09-18,Growth,Organic,199
+2343,T0464,signup,2025-09-18,Starter,Paid Search,49
+116,T0026,onboarding_complete,2025-09-19,Starter,Organic,49
+137,T0034,signup,2025-09-19,Growth,Paid Search,199
+615,T0127,signup,2025-09-19,Scale,Organic,599
+1054,T0196,onboarding_complete,2025-09-19,Growth,Paid Search,199
+1172,T0224,feature_used,2025-09-19,Growth,Direct,199
+1368,T0265,signup,2025-09-19,Starter,Paid Search,49
+1583,T0296,signup,2025-09-19,Starter,Organic,49
+1584,T0296,onboarding_complete,2025-09-19,Starter,Organic,49
+1794,T0341,signup,2025-09-19,Starter,Direct,49
+1795,T0341,onboarding_complete,2025-09-19,Starter,Direct,49
+1796,T0341,first_key_action,2025-09-19,Starter,Direct,49
+1950,T0378,signup,2025-09-19,Starter,Organic,49
+2106,T0411,first_key_action,2025-09-19,Scale,Referral,599
+2209,T0442,signup,2025-09-19,Starter,Paid Search,49
+2344,T0464,onboarding_complete,2025-09-19,Starter,Paid Search,49
+2526,T0497,signup,2025-09-19,Starter,Organic,49
+616,T0127,onboarding_complete,2025-09-20,Scale,Organic,599
+894,T0170,signup,2025-09-20,Growth,Paid Search,199
+1254,T0239,signup,2025-09-20,Scale,Paid Search,599
+1638,T0307,onboarding_complete,2025-09-20,Scale,Direct,599
+27,T0006,signup,2025-09-21,Scale,Direct,599
+74,T0017,signup,2025-09-21,Starter,Paid Search,49
+138,T0034,onboarding_complete,2025-09-21,Growth,Paid Search,199
+881,T0168,signup,2025-09-21,Starter,Direct,49
+895,T0170,onboarding_complete,2025-09-21,Growth,Paid Search,199
+954,T0178,first_key_action,2025-09-21,Growth,Paid Search,199
+1055,T0196,first_key_action,2025-09-21,Growth,Paid Search,199
+1071,T0201,signup,2025-09-21,Starter,Paid Search,49
+1137,T0217,signup,2025-09-21,Growth,Paid Search,199
+1138,T0217,onboarding_complete,2025-09-21,Growth,Paid Search,199
+1309,T0248,signup,2025-09-21,Growth,Direct,199
+1819,T0344,signup,2025-09-21,Starter,Organic,49
+2107,T0411,churn,2025-09-21,Scale,Referral,0
+2178,T0429,onboarding_complete,2025-09-21,Growth,Organic,199
+2210,T0442,onboarding_complete,2025-09-21,Starter,Paid Search,49
+2261,T0451,signup,2025-09-21,Growth,Direct,199
+2527,T0497,onboarding_complete,2025-09-21,Starter,Organic,49
+75,T0017,onboarding_complete,2025-09-22,Starter,Paid Search,49
+168,T0042,feature_used,2025-09-22,Scale,Organic,599
+1369,T0265,onboarding_complete,2025-09-22,Starter,Paid Search,49
+1951,T0378,onboarding_complete,2025-09-22,Starter,Organic,49
+2179,T0429,first_key_action,2025-09-22,Growth,Organic,199
+2262,T0451,onboarding_complete,2025-09-22,Growth,Direct,199
+2360,T0470,signup,2025-09-22,Starter,Direct,49
+326,T0076,signup,2025-09-23,Starter,Paid Search,49
+882,T0168,onboarding_complete,2025-09-23,Starter,Direct,49
+883,T0168,first_key_action,2025-09-23,Starter,Direct,49
+1001,T0186,feature_used,2025-09-23,Starter,Paid Search,49
+1091,T0205,signup,2025-09-23,Growth,Organic,199
+1092,T0205,onboarding_complete,2025-09-23,Growth,Organic,199
+1255,T0239,onboarding_complete,2025-09-23,Scale,Paid Search,599
+1996,T0388,feature_used,2025-09-23,Growth,Paid Search,199
+2083,T0402,signup,2025-09-23,Scale,Paid Search,599
+2345,T0464,first_key_action,2025-09-23,Starter,Paid Search,49
+2361,T0470,onboarding_complete,2025-09-23,Starter,Direct,49
+28,T0006,onboarding_complete,2025-09-24,Scale,Direct,599
+117,T0026,first_key_action,2025-09-24,Starter,Organic,49
+155,T0040,feature_used,2025-09-24,Starter,Referral,49
+536,T0112,signup,2025-09-24,Scale,Organic,599
+586,T0120,signup,2025-09-24,Growth,Paid Search,199
+587,T0120,onboarding_complete,2025-09-24,Growth,Paid Search,199
+1072,T0201,onboarding_complete,2025-09-24,Starter,Paid Search,49
+1310,T0248,onboarding_complete,2025-09-24,Growth,Direct,199
+1311,T0248,first_key_action,2025-09-24,Growth,Direct,199
+1370,T0265,first_key_action,2025-09-24,Starter,Paid Search,49
+1498,T0284,signup,2025-09-24,Starter,Referral,49
+1528,T0288,signup,2025-09-24,Growth,Organic,199
+1639,T0307,first_key_action,2025-09-24,Scale,Direct,599
+76,T0017,first_key_action,2025-09-25,Starter,Paid Search,49
+537,T0112,onboarding_complete,2025-09-25,Scale,Organic,599
+617,T0127,first_key_action,2025-09-25,Scale,Organic,599
+1056,T0196,churn,2025-09-25,Growth,Paid Search,0
+1139,T0217,first_key_action,2025-09-25,Growth,Paid Search,199
+1529,T0288,onboarding_complete,2025-09-25,Growth,Organic,199
+1952,T0378,first_key_action,2025-09-25,Starter,Organic,49
+2348,T0465,signup,2025-09-25,Starter,Direct,49
+2349,T0465,onboarding_complete,2025-09-25,Starter,Direct,49
+327,T0076,onboarding_complete,2025-09-26,Starter,Paid Search,49
+588,T0120,first_key_action,2025-09-26,Growth,Paid Search,199
+1173,T0224,feature_used,2025-09-26,Growth,Direct,199
+1499,T0284,onboarding_complete,2025-09-26,Starter,Referral,49
+1728,T0327,signup,2025-09-26,Starter,Organic,49
+1729,T0327,onboarding_complete,2025-09-26,Starter,Organic,49
+1797,T0341,feature_used,2025-09-26,Starter,Direct,49
+2021,T0393,signup,2025-09-26,Scale,Paid Search,599
+2084,T0402,onboarding_complete,2025-09-26,Scale,Paid Search,599
+77,T0017,churn,2025-09-27,Starter,Paid Search,0
+359,T0083,signup,2025-09-27,Scale,Paid Search,599
+1140,T0217,churn,2025-09-27,Growth,Paid Search,0
+1387,T0269,signup,2025-09-27,Starter,Direct,49
+1466,T0279,signup,2025-09-27,Growth,Paid Search,199
+1467,T0279,onboarding_complete,2025-09-27,Growth,Paid Search,199
+2263,T0451,first_key_action,2025-09-27,Growth,Direct,199
+106,T0023,signup,2025-09-28,Starter,Organic,49
+955,T0178,feature_used,2025-09-28,Growth,Paid Search,199
+1073,T0201,first_key_action,2025-09-28,Starter,Paid Search,49
+1256,T0239,first_key_action,2025-09-28,Scale,Paid Search,599
+1388,T0269,onboarding_complete,2025-09-28,Starter,Direct,49
+1863,T0353,signup,2025-09-28,Growth,Organic,199
+2022,T0393,onboarding_complete,2025-09-28,Scale,Paid Search,599
+2023,T0393,first_key_action,2025-09-28,Scale,Paid Search,599
+2180,T0429,churn,2025-09-28,Growth,Organic,0
+2362,T0470,first_key_action,2025-09-28,Starter,Direct,49
+50,T0012,signup,2025-09-29,Starter,Organic,49
+51,T0012,onboarding_complete,2025-09-29,Starter,Organic,49
+169,T0042,feature_used,2025-09-29,Scale,Organic,599
+328,T0076,first_key_action,2025-09-29,Starter,Paid Search,49
+538,T0112,first_key_action,2025-09-29,Scale,Organic,599
+602,T0122,signup,2025-09-29,Growth,Organic,199
+1468,T0279,first_key_action,2025-09-29,Growth,Paid Search,199
+1500,T0284,first_key_action,2025-09-29,Starter,Referral,49
+2058,T0397,signup,2025-09-29,Scale,Paid Search,599
+186,T0049,signup,2025-09-30,Scale,Organic,599
+298,T0071,signup,2025-09-30,Growth,Organic,199
+299,T0071,onboarding_complete,2025-09-30,Growth,Organic,199
+360,T0083,onboarding_complete,2025-09-30,Scale,Paid Search,599
+361,T0083,first_key_action,2025-09-30,Scale,Paid Search,599
+603,T0122,onboarding_complete,2025-09-30,Growth,Organic,199
+884,T0168,feature_used,2025-09-30,Starter,Direct,49
+1002,T0186,feature_used,2025-09-30,Starter,Paid Search,49
+1389,T0269,first_key_action,2025-09-30,Starter,Direct,49
+1530,T0288,first_key_action,2025-09-30,Growth,Organic,199
+1798,T0341,churn,2025-09-30,Starter,Direct,0
+1864,T0353,onboarding_complete,2025-09-30,Growth,Organic,199
+1997,T0388,feature_used,2025-09-30,Growth,Paid Search,199
+2093,T0407,signup,2025-09-30,Starter,Paid Search,49
+2186,T0434,signup,2025-09-30,Starter,Paid Search,49
+2325,T0458,signup,2025-09-30,Starter,Paid Search,49
+2346,T0464,feature_used,2025-09-30,Starter,Paid Search,49
+2350,T0465,first_key_action,2025-09-30,Starter,Direct,49
+107,T0023,onboarding_complete,2025-10-01,Starter,Organic,49
+118,T0026,churn,2025-10-01,Starter,Organic,0
+156,T0040,feature_used,2025-10-01,Starter,Referral,49
+329,T0076,churn,2025-10-01,Starter,Paid Search,0
+1312,T0248,feature_used,2025-10-01,Growth,Direct,199
+1371,T0265,feature_used,2025-10-01,Starter,Paid Search,49
+1614,T0301,signup,2025-10-01,Growth,Organic,199
+1640,T0307,feature_used,2025-10-01,Scale,Direct,599
+2059,T0397,onboarding_complete,2025-10-01,Scale,Paid Search,599
+2326,T0458,onboarding_complete,2025-10-01,Starter,Paid Search,49
+2387,T0472,signup,2025-10-01,Growth,Paid Search,199
+187,T0049,onboarding_complete,2025-10-02,Scale,Organic,599
+237,T0060,signup,2025-10-02,Starter,Referral,49
+405,T0088,signup,2025-10-02,Starter,Organic,49
+618,T0127,feature_used,2025-10-02,Scale,Organic,599
+1174,T0224,churn,2025-10-02,Growth,Direct,0
+1696,T0317,signup,2025-10-02,Starter,Referral,49
+1896,T0362,signup,2025-10-02,Growth,Organic,199
+1953,T0378,feature_used,2025-10-02,Starter,Organic,49
+2094,T0407,onboarding_complete,2025-10-02,Starter,Paid Search,49
+2187,T0434,onboarding_complete,2025-10-02,Starter,Paid Search,49
+2388,T0472,onboarding_complete,2025-10-02,Growth,Paid Search,199
+52,T0012,first_key_action,2025-10-03,Starter,Organic,49
+485,T0098,signup,2025-10-03,Growth,Paid Search,199
+589,T0120,feature_used,2025-10-03,Growth,Paid Search,199
+956,T0178,churn,2025-10-03,Growth,Paid Search,0
+2247,T0447,signup,2025-10-03,Growth,Organic,199
+2248,T0447,onboarding_complete,2025-10-03,Growth,Organic,199
+108,T0023,first_key_action,2025-10-04,Starter,Organic,49
+238,T0060,onboarding_complete,2025-10-04,Starter,Referral,49
+406,T0088,onboarding_complete,2025-10-04,Starter,Organic,49
+783,T0153,signup,2025-10-04,Growth,Organic,199
+984,T0183,signup,2025-10-04,Growth,Paid Search,199
+1697,T0318,signup,2025-10-04,Starter,Paid Search,49
+1698,T0318,onboarding_complete,2025-10-04,Starter,Paid Search,49
+1954,T0378,churn,2025-10-04,Starter,Organic,0
+2122,T0419,signup,2025-10-04,Scale,Paid Search,599
+2264,T0451,feature_used,2025-10-04,Growth,Direct,199
+143,T0038,signup,2025-10-05,Starter,Direct,49
+784,T0153,onboarding_complete,2025-10-05,Growth,Organic,199
+985,T0183,onboarding_complete,2025-10-05,Growth,Paid Search,199
+1074,T0201,feature_used,2025-10-05,Starter,Paid Search,49
+1099,T0210,signup,2025-10-05,Scale,Paid Search,599
+1100,T0210,onboarding_complete,2025-10-05,Scale,Paid Search,599
+1164,T0223,signup,2025-10-05,Growth,Organic,199
+1257,T0239,feature_used,2025-10-05,Scale,Paid Search,599
+1897,T0362,onboarding_complete,2025-10-05,Growth,Organic,199
+2024,T0393,feature_used,2025-10-05,Scale,Paid Search,599
+2347,T0464,churn,2025-10-05,Starter,Paid Search,0
+2363,T0470,feature_used,2025-10-05,Starter,Direct,49
+144,T0038,onboarding_complete,2025-10-06,Starter,Direct,49
+170,T0042,feature_used,2025-10-06,Scale,Organic,599
+188,T0049,first_key_action,2025-10-06,Scale,Organic,599
+539,T0112,feature_used,2025-10-06,Scale,Organic,599
+686,T0137,signup,2025-10-06,Growth,Organic,199
+814,T0162,signup,2025-10-06,Growth,Paid Search,199
+815,T0162,onboarding_complete,2025-10-06,Growth,Paid Search,199
+1003,T0186,churn,2025-10-06,Starter,Paid Search,0
+1188,T0226,signup,2025-10-06,Growth,Organic,199
+1366,T0264,signup,2025-10-06,Growth,Organic,199
+1372,T0265,churn,2025-10-06,Starter,Paid Search,0
+1469,T0279,feature_used,2025-10-06,Growth,Paid Search,199
+1501,T0284,feature_used,2025-10-06,Starter,Referral,49
+2060,T0397,first_key_action,2025-10-06,Scale,Paid Search,599
+2188,T0434,first_key_action,2025-10-06,Starter,Paid Search,49
+2389,T0472,first_key_action,2025-10-06,Growth,Paid Search,199
+362,T0083,feature_used,2025-10-07,Scale,Paid Search,599
+407,T0088,first_key_action,2025-10-07,Starter,Organic,49
+816,T0162,first_key_action,2025-10-07,Growth,Paid Search,199
+885,T0168,feature_used,2025-10-07,Starter,Direct,49
+896,T0171,signup,2025-10-07,Growth,Referral,199
+986,T0183,first_key_action,2025-10-07,Growth,Paid Search,199
+1200,T0232,signup,2025-10-07,Growth,Direct,199
+1390,T0269,feature_used,2025-10-07,Starter,Direct,49
+1531,T0288,feature_used,2025-10-07,Growth,Organic,199
+1662,T0310,signup,2025-10-07,Growth,Organic,199
+1998,T0388,feature_used,2025-10-07,Growth,Paid Search,199
+2351,T0465,feature_used,2025-10-07,Starter,Direct,49
+53,T0012,churn,2025-10-08,Starter,Organic,0
+157,T0040,feature_used,2025-10-08,Starter,Referral,49
+897,T0171,onboarding_complete,2025-10-08,Growth,Referral,199
+1165,T0223,onboarding_complete,2025-10-08,Growth,Organic,199
+1313,T0248,feature_used,2025-10-08,Growth,Direct,199
+1641,T0307,feature_used,2025-10-08,Scale,Direct,599
+1898,T0362,first_key_action,2025-10-08,Growth,Organic,199
+619,T0127,feature_used,2025-10-09,Scale,Organic,599
+687,T0137,onboarding_complete,2025-10-09,Growth,Organic,199
+761,T0148,signup,2025-10-09,Starter,Paid Search,49
+1367,T0264,onboarding_complete,2025-10-09,Growth,Organic,199
+145,T0038,first_key_action,2025-10-10,Starter,Direct,49
+590,T0120,feature_used,2025-10-10,Growth,Paid Search,199
+1101,T0210,first_key_action,2025-10-10,Scale,Paid Search,599
+1201,T0232,onboarding_complete,2025-10-10,Growth,Direct,199
+2169,T0428,signup,2025-10-10,Scale,Paid Search,599
+109,T0023,feature_used,2025-10-11,Starter,Organic,49
+762,T0148,onboarding_complete,2025-10-11,Starter,Paid Search,49
+1202,T0232,first_key_action,2025-10-11,Growth,Direct,199
+1685,T0314,signup,2025-10-11,Growth,Organic,199
+1686,T0314,onboarding_complete,2025-10-11,Growth,Organic,199
+2051,T0395,signup,2025-10-11,Starter,Direct,49
+2265,T0451,feature_used,2025-10-11,Growth,Direct,199
+173,T0043,signup,2025-10-12,Scale,Referral,599
+1075,T0201,feature_used,2025-10-12,Starter,Paid Search,49
+1258,T0239,feature_used,2025-10-12,Scale,Paid Search,599
+1314,T0248,churn,2025-10-12,Growth,Direct,0
+2025,T0393,feature_used,2025-10-12,Scale,Paid Search,599
+2170,T0428,onboarding_complete,2025-10-12,Scale,Paid Search,599
+2364,T0470,feature_used,2025-10-12,Starter,Direct,49
+171,T0042,feature_used,2025-10-13,Scale,Organic,599
+189,T0049,feature_used,2025-10-13,Scale,Organic,599
+540,T0112,feature_used,2025-10-13,Scale,Organic,599
+898,T0171,first_key_action,2025-10-13,Growth,Referral,199
+1166,T0223,first_key_action,2025-10-13,Growth,Organic,199
+1442,T0275,signup,2025-10-13,Starter,Organic,49
+1470,T0279,feature_used,2025-10-13,Growth,Paid Search,199
+1502,T0284,feature_used,2025-10-13,Starter,Referral,49
+1618,T0304,signup,2025-10-13,Starter,Organic,49
+1619,T0304,onboarding_complete,2025-10-13,Starter,Organic,49
+1687,T0314,first_key_action,2025-10-13,Growth,Organic,199
+2061,T0397,feature_used,2025-10-13,Scale,Paid Search,599
+2189,T0434,feature_used,2025-10-13,Starter,Paid Search,49
+2390,T0472,feature_used,2025-10-13,Growth,Paid Search,199
+31,T0008,signup,2025-10-14,Growth,Organic,199
+363,T0083,feature_used,2025-10-14,Scale,Paid Search,599
+408,T0088,feature_used,2025-10-14,Starter,Organic,49
+817,T0162,feature_used,2025-10-14,Growth,Paid Search,199
+886,T0168,feature_used,2025-10-14,Starter,Direct,49
+987,T0183,feature_used,2025-10-14,Growth,Paid Search,199
+1391,T0269,feature_used,2025-10-14,Starter,Direct,49
+1532,T0288,feature_used,2025-10-14,Growth,Organic,199
+1999,T0388,feature_used,2025-10-14,Growth,Paid Search,199
+2052,T0395,onboarding_complete,2025-10-14,Starter,Direct,49
+2253,T0449,signup,2025-10-14,Starter,Organic,49
+2339,T0462,signup,2025-10-14,Starter,Paid Search,49
+2352,T0465,feature_used,2025-10-14,Starter,Direct,49
+110,T0023,churn,2025-10-15,Starter,Organic,0
+158,T0040,feature_used,2025-10-15,Starter,Referral,49
+688,T0138,signup,2025-10-15,Starter,Paid Search,49
+933,T0174,signup,2025-10-15,Growth,Paid Search,199
+1093,T0206,signup,2025-10-15,Starter,Referral,49
+1642,T0307,feature_used,2025-10-15,Scale,Direct,599
+1692,T0316,signup,2025-10-15,Starter,Paid Search,49
+1899,T0362,feature_used,2025-10-15,Growth,Organic,199
+2340,T0462,onboarding_complete,2025-10-15,Starter,Paid Search,49
+32,T0008,onboarding_complete,2025-10-16,Growth,Organic,199
+63,T0015,signup,2025-10-16,Growth,Organic,199
+620,T0127,feature_used,2025-10-16,Scale,Organic,599
+763,T0148,first_key_action,2025-10-16,Starter,Paid Search,49
+934,T0174,onboarding_complete,2025-10-16,Growth,Paid Search,199
+1274,T0241,signup,2025-10-16,Starter,Organic,49
+1443,T0275,onboarding_complete,2025-10-16,Starter,Organic,49
+1624,T0306,signup,2025-10-16,Scale,Direct,599
+1693,T0316,onboarding_complete,2025-10-16,Starter,Paid Search,49
+1694,T0316,first_key_action,2025-10-16,Starter,Paid Search,49
+2171,T0428,first_key_action,2025-10-16,Scale,Paid Search,599
+64,T0015,onboarding_complete,2025-10-17,Growth,Organic,199
+146,T0038,feature_used,2025-10-17,Starter,Direct,49
+159,T0040,churn,2025-10-17,Starter,Referral,0
+591,T0120,feature_used,2025-10-17,Growth,Paid Search,199
+689,T0138,onboarding_complete,2025-10-17,Starter,Paid Search,49
+1102,T0210,feature_used,2025-10-17,Scale,Paid Search,599
+1275,T0241,onboarding_complete,2025-10-17,Starter,Organic,49
+1620,T0304,first_key_action,2025-10-17,Starter,Organic,49
+2053,T0395,first_key_action,2025-10-17,Starter,Direct,49
+2254,T0449,onboarding_complete,2025-10-17,Starter,Organic,49
+2451,T0483,signup,2025-10-17,Scale,Referral,599
+65,T0015,first_key_action,2025-10-18,Growth,Organic,199
+350,T0081,signup,2025-10-18,Starter,Referral,49
+1203,T0232,feature_used,2025-10-18,Growth,Direct,199
+1695,T0316,churn,2025-10-18,Starter,Paid Search,0
+2160,T0427,signup,2025-10-18,Scale,Referral,599
+2161,T0427,onboarding_complete,2025-10-18,Scale,Referral,599
+2266,T0451,feature_used,2025-10-18,Growth,Direct,199
+477,T0096,signup,2025-10-19,Scale,Organic,599
+1076,T0201,feature_used,2025-10-19,Starter,Paid Search,49
+1259,T0239,feature_used,2025-10-19,Scale,Paid Search,599
+1625,T0306,onboarding_complete,2025-10-19,Scale,Direct,599
+2026,T0393,feature_used,2025-10-19,Scale,Paid Search,599
+2255,T0449,first_key_action,2025-10-19,Starter,Organic,49
+2365,T0470,feature_used,2025-10-19,Starter,Direct,49
+172,T0042,churn,2025-10-20,Scale,Organic,0
+190,T0049,feature_used,2025-10-20,Scale,Organic,599
+232,T0056,signup,2025-10-20,Growth,Paid Search,199
+351,T0081,onboarding_complete,2025-10-20,Starter,Referral,49
+352,T0082,signup,2025-10-20,Starter,Organic,49
+541,T0112,feature_used,2025-10-20,Scale,Organic,599
+899,T0171,feature_used,2025-10-20,Growth,Referral,199
+1059,T0198,signup,2025-10-20,Scale,Organic,599
+1167,T0223,churn,2025-10-20,Growth,Organic,0
+1471,T0279,feature_used,2025-10-20,Growth,Paid Search,199
+1503,T0284,feature_used,2025-10-20,Starter,Referral,49
+1626,T0306,first_key_action,2025-10-20,Scale,Direct,599
+1688,T0314,feature_used,2025-10-20,Growth,Organic,199
+2062,T0397,feature_used,2025-10-20,Scale,Paid Search,599
+2190,T0434,feature_used,2025-10-20,Starter,Paid Search,49
+2391,T0472,feature_used,2025-10-20,Growth,Paid Search,199
+233,T0056,onboarding_complete,2025-10-21,Growth,Paid Search,199
+353,T0082,onboarding_complete,2025-10-21,Starter,Organic,49
+354,T0082,first_key_action,2025-10-21,Starter,Organic,49
+364,T0083,feature_used,2025-10-21,Scale,Paid Search,599
+409,T0088,feature_used,2025-10-21,Starter,Organic,49
+518,T0108,signup,2025-10-21,Scale,Direct,599
+818,T0162,feature_used,2025-10-21,Growth,Paid Search,199
+887,T0168,feature_used,2025-10-21,Starter,Direct,49
+988,T0183,feature_used,2025-10-21,Growth,Paid Search,199
+1392,T0269,feature_used,2025-10-21,Starter,Direct,49
+1533,T0288,feature_used,2025-10-21,Growth,Organic,199
+1700,T0320,signup,2025-10-21,Scale,Paid Search,599
+2000,T0388,feature_used,2025-10-21,Growth,Paid Search,199
+2353,T0465,churn,2025-10-21,Starter,Direct,0
+292,T0069,signup,2025-10-22,Growth,Paid Search,199
+478,T0096,onboarding_complete,2025-10-22,Scale,Organic,599
+690,T0138,first_key_action,2025-10-22,Starter,Paid Search,49
+1060,T0198,onboarding_complete,2025-10-22,Scale,Organic,599
+1355,T0259,signup,2025-10-22,Starter,Organic,49
+1643,T0307,feature_used,2025-10-22,Scale,Direct,599
+1900,T0362,feature_used,2025-10-22,Growth,Organic,199
+1955,T0379,signup,2025-10-22,Starter,Direct,49
+2162,T0427,first_key_action,2025-10-22,Scale,Referral,599
+2191,T0434,churn,2025-10-22,Starter,Paid Search,0
+621,T0127,feature_used,2025-10-23,Scale,Organic,599
+764,T0148,feature_used,2025-10-23,Starter,Paid Search,49
+1570,T0293,signup,2025-10-23,Growth,Paid Search,199
+1660,T0309,signup,2025-10-23,Growth,Organic,199
+1661,T0309,onboarding_complete,2025-10-23,Growth,Organic,199
+1701,T0320,onboarding_complete,2025-10-23,Scale,Paid Search,599
+2172,T0428,feature_used,2025-10-23,Scale,Paid Search,599
+147,T0038,feature_used,2025-10-24,Starter,Direct,49
+377,T0087,signup,2025-10-24,Growth,Organic,199
+519,T0108,onboarding_complete,2025-10-24,Scale,Direct,599
+592,T0120,feature_used,2025-10-24,Growth,Paid Search,199
+1103,T0210,feature_used,2025-10-24,Scale,Paid Search,599
+1356,T0259,onboarding_complete,2025-10-24,Starter,Organic,49
+1364,T0263,signup,2025-10-24,Starter,Organic,49
+1621,T0304,feature_used,2025-10-24,Starter,Organic,49
+2054,T0395,feature_used,2025-10-24,Starter,Direct,49
+2194,T0436,signup,2025-10-24,Growth,Referral,199
+66,T0015,feature_used,2025-10-25,Growth,Organic,199
+293,T0069,onboarding_complete,2025-10-25,Growth,Paid Search,199
+378,T0087,onboarding_complete,2025-10-25,Growth,Organic,199
+379,T0087,first_key_action,2025-10-25,Growth,Organic,199
+1204,T0232,feature_used,2025-10-25,Growth,Direct,199
+1571,T0293,onboarding_complete,2025-10-25,Growth,Paid Search,199
+1622,T0304,churn,2025-10-25,Starter,Organic,0
+1989,T0386,signup,2025-10-25,Growth,Paid Search,199
+2267,T0451,feature_used,2025-10-25,Growth,Direct,199
+1077,T0201,feature_used,2025-10-26,Starter,Paid Search,49
+1260,T0239,feature_used,2025-10-26,Scale,Paid Search,599
+1702,T0320,first_key_action,2025-10-26,Scale,Paid Search,599
+2027,T0393,feature_used,2025-10-26,Scale,Paid Search,599
+2102,T0410,signup,2025-10-26,Starter,Referral,49
+2103,T0410,onboarding_complete,2025-10-26,Starter,Referral,49
+2256,T0449,feature_used,2025-10-26,Starter,Organic,49
+2338,T0461,signup,2025-10-26,Starter,Direct,49
+2366,T0470,feature_used,2025-10-26,Starter,Direct,49
+178,T0047,signup,2025-10-27,Starter,Direct,49
+191,T0049,feature_used,2025-10-27,Scale,Organic,599
+266,T0066,signup,2025-10-27,Starter,Organic,49
+410,T0088,churn,2025-10-27,Starter,Organic,0
+479,T0096,first_key_action,2025-10-27,Scale,Organic,599
+542,T0112,feature_used,2025-10-27,Scale,Organic,599
+900,T0171,feature_used,2025-10-27,Growth,Referral,199
+1193,T0228,signup,2025-10-27,Starter,Organic,49
+1365,T0263,onboarding_complete,2025-10-27,Starter,Organic,49
+1472,T0279,feature_used,2025-10-27,Growth,Paid Search,199
+1504,T0284,feature_used,2025-10-27,Starter,Referral,49
+1627,T0306,feature_used,2025-10-27,Scale,Direct,599
+1689,T0314,feature_used,2025-10-27,Growth,Organic,199
+1730,T0328,signup,2025-10-27,Growth,Direct,199
+1944,T0376,signup,2025-10-27,Starter,Referral,49
+1990,T0386,onboarding_complete,2025-10-27,Growth,Paid Search,199
+2063,T0397,feature_used,2025-10-27,Scale,Paid Search,599
+2392,T0472,feature_used,2025-10-27,Growth,Paid Search,199
+179,T0047,onboarding_complete,2025-10-28,Starter,Direct,49
+290,T0068,signup,2025-10-28,Growth,Referral,199
+291,T0068,onboarding_complete,2025-10-28,Growth,Referral,199
+355,T0082,feature_used,2025-10-28,Starter,Organic,49
+365,T0083,feature_used,2025-10-28,Scale,Paid Search,599
+520,T0108,first_key_action,2025-10-28,Scale,Direct,599
+649,T0132,signup,2025-10-28,Growth,Organic,199
+650,T0132,onboarding_complete,2025-10-28,Growth,Organic,199
+811,T0160,signup,2025-10-28,Starter,Direct,49
+819,T0162,feature_used,2025-10-28,Growth,Paid Search,199
+888,T0168,feature_used,2025-10-28,Starter,Direct,49
+989,T0183,feature_used,2025-10-28,Growth,Paid Search,199
+1194,T0228,onboarding_complete,2025-10-28,Starter,Organic,49
+1393,T0269,feature_used,2025-10-28,Starter,Direct,49
+1534,T0288,feature_used,2025-10-28,Growth,Organic,199
+1731,T0328,onboarding_complete,2025-10-28,Growth,Direct,199
+2001,T0388,feature_used,2025-10-28,Growth,Paid Search,199
+691,T0138,feature_used,2025-10-29,Starter,Paid Search,49
+1357,T0259,first_key_action,2025-10-29,Starter,Organic,49
+1644,T0307,feature_used,2025-10-29,Scale,Direct,599
+1836,T0346,signup,2025-10-29,Growth,Referral,199
+1901,T0362,feature_used,2025-10-29,Growth,Organic,199
+1945,T0376,onboarding_complete,2025-10-29,Starter,Referral,49
+2163,T0427,feature_used,2025-10-29,Scale,Referral,599
+2443,T0481,signup,2025-10-29,Growth,Paid Search,199
+2444,T0481,onboarding_complete,2025-10-29,Growth,Paid Search,199
+267,T0066,onboarding_complete,2025-10-30,Starter,Organic,49
+622,T0127,feature_used,2025-10-30,Scale,Organic,599
+765,T0148,feature_used,2025-10-30,Starter,Paid Search,49
+1403,T0272,signup,2025-10-30,Growth,Paid Search,199
+2173,T0428,feature_used,2025-10-30,Scale,Paid Search,599
+148,T0038,feature_used,2025-10-31,Starter,Direct,49
+225,T0055,signup,2025-10-31,Growth,Organic,199
+226,T0055,onboarding_complete,2025-10-31,Growth,Organic,199
+593,T0120,feature_used,2025-10-31,Growth,Paid Search,199
+935,T0175,signup,2025-10-31,Growth,Organic,199
+1104,T0210,feature_used,2025-10-31,Scale,Paid Search,599
+1690,T0314,churn,2025-10-31,Growth,Organic,0
+2018,T0391,signup,2025-10-31,Starter,Referral,49
+2055,T0395,feature_used,2025-10-31,Starter,Direct,49
+67,T0015,feature_used,2025-11-01,Growth,Organic,199
+334,T0078,signup,2025-11-01,Growth,Paid Search,199
+380,T0087,feature_used,2025-11-01,Growth,Organic,199
+1205,T0232,feature_used,2025-11-01,Growth,Direct,199
+1732,T0328,first_key_action,2025-11-01,Growth,Direct,199
+2268,T0451,feature_used,2025-11-01,Growth,Direct,199
+139,T0035,signup,2025-11-02,Starter,Organic,49
+180,T0047,first_key_action,2025-11-02,Starter,Direct,49
+936,T0175,onboarding_complete,2025-11-02,Growth,Organic,199
+1078,T0201,feature_used,2025-11-02,Starter,Paid Search,49
+1261,T0239,feature_used,2025-11-02,Scale,Paid Search,599
+1360,T0260,signup,2025-11-02,Starter,Organic,49
+1404,T0272,onboarding_complete,2025-11-02,Growth,Paid Search,199
+1623,T0305,signup,2025-11-02,Starter,Organic,49
+1703,T0320,feature_used,2025-11-02,Scale,Paid Search,599
+1946,T0376,first_key_action,2025-11-02,Starter,Referral,49
+2028,T0393,feature_used,2025-11-02,Scale,Paid Search,599
+2257,T0449,feature_used,2025-11-02,Starter,Organic,49
+2367,T0470,feature_used,2025-11-02,Starter,Direct,49
+192,T0049,feature_used,2025-11-03,Scale,Organic,599
+227,T0055,first_key_action,2025-11-03,Growth,Organic,199
+372,T0084,signup,2025-11-03,Starter,Referral,49
+480,T0096,feature_used,2025-11-03,Scale,Organic,599
+543,T0112,feature_used,2025-11-03,Scale,Organic,599
+901,T0171,feature_used,2025-11-03,Growth,Referral,199
+1473,T0279,feature_used,2025-11-03,Growth,Paid Search,199
+1505,T0284,feature_used,2025-11-03,Starter,Referral,49
+1628,T0306,feature_used,2025-11-03,Scale,Direct,599
+1716,T0324,signup,2025-11-03,Growth,Referral,199
+2064,T0397,feature_used,2025-11-03,Scale,Paid Search,599
+2068,T0399,signup,2025-11-03,Starter,Paid Search,49
+2393,T0472,feature_used,2025-11-03,Growth,Paid Search,199
+54,T0013,signup,2025-11-04,Scale,Direct,599
+55,T0013,onboarding_complete,2025-11-04,Scale,Direct,599
+268,T0066,first_key_action,2025-11-04,Starter,Organic,49
+335,T0078,onboarding_complete,2025-11-04,Growth,Paid Search,199
+356,T0082,feature_used,2025-11-04,Starter,Organic,49
+366,T0083,feature_used,2025-11-04,Scale,Paid Search,599
+373,T0084,onboarding_complete,2025-11-04,Starter,Referral,49
+521,T0108,feature_used,2025-11-04,Scale,Direct,599
+820,T0162,feature_used,2025-11-04,Growth,Paid Search,199
+889,T0168,feature_used,2025-11-04,Starter,Direct,49
+990,T0183,churn,2025-11-04,Growth,Paid Search,0
+1276,T0242,signup,2025-11-04,Growth,Organic,199
+1394,T0269,feature_used,2025-11-04,Starter,Direct,49
+1535,T0288,feature_used,2025-11-04,Growth,Organic,199
+1902,T0362,churn,2025-11-04,Growth,Organic,0
+2002,T0388,feature_used,2025-11-04,Growth,Paid Search,199
+2069,T0399,onboarding_complete,2025-11-04,Starter,Paid Search,49
+149,T0038,churn,2025-11-05,Starter,Direct,0
+692,T0138,feature_used,2025-11-05,Starter,Paid Search,49
+1358,T0259,feature_used,2025-11-05,Starter,Organic,49
+1645,T0307,feature_used,2025-11-05,Scale,Direct,599
+2164,T0427,feature_used,2025-11-05,Scale,Referral,599
+623,T0127,feature_used,2025-11-06,Scale,Organic,599
+766,T0148,feature_used,2025-11-06,Starter,Paid Search,49
+937,T0175,first_key_action,2025-11-06,Growth,Organic,199
+1277,T0242,onboarding_complete,2025-11-06,Growth,Organic,199
+1699,T0319,signup,2025-11-06,Scale,Organic,599
+1704,T0320,churn,2025-11-06,Scale,Paid Search,0
+2174,T0428,feature_used,2025-11-06,Scale,Paid Search,599
+2258,T0449,churn,2025-11-06,Starter,Organic,0
+2273,T0452,signup,2025-11-06,Growth,Direct,199
+78,T0018,signup,2025-11-07,Growth,Paid Search,199
+594,T0120,feature_used,2025-11-07,Growth,Paid Search,199
+1036,T0194,signup,2025-11-07,Scale,Referral,599
+1105,T0210,feature_used,2025-11-07,Scale,Paid Search,599
+1405,T0272,first_key_action,2025-11-07,Growth,Paid Search,199
+1865,T0354,signup,2025-11-07,Starter,Paid Search,49
+1866,T0354,onboarding_complete,2025-11-07,Starter,Paid Search,49
+2056,T0395,churn,2025-11-07,Starter,Direct,0
+2274,T0452,onboarding_complete,2025-11-07,Growth,Direct,199
+2445,T0482,signup,2025-11-07,Starter,Organic,49
+68,T0015,feature_used,2025-11-08,Growth,Organic,199
+176,T0046,signup,2025-11-08,Starter,Referral,49
+177,T0046,onboarding_complete,2025-11-08,Starter,Referral,49
+381,T0087,feature_used,2025-11-08,Growth,Organic,199
+1037,T0194,onboarding_complete,2025-11-08,Scale,Referral,599
+1206,T0232,feature_used,2025-11-08,Growth,Direct,199
+1733,T0328,feature_used,2025-11-08,Growth,Direct,199
+2269,T0451,feature_used,2025-11-08,Growth,Direct,199
+2275,T0452,first_key_action,2025-11-08,Growth,Direct,199
+181,T0047,feature_used,2025-11-09,Starter,Direct,49
+767,T0148,churn,2025-11-09,Starter,Paid Search,0
+1079,T0201,feature_used,2025-11-09,Starter,Paid Search,49
+1262,T0239,feature_used,2025-11-09,Scale,Paid Search,599
+1615,T0302,signup,2025-11-09,Growth,Organic,199
+1947,T0376,feature_used,2025-11-09,Starter,Referral,49
+2029,T0393,feature_used,2025-11-09,Scale,Paid Search,599
+2368,T0470,feature_used,2025-11-09,Starter,Direct,49
+2446,T0482,onboarding_complete,2025-11-09,Starter,Organic,49
+193,T0049,feature_used,2025-11-10,Scale,Organic,599
+228,T0055,feature_used,2025-11-10,Growth,Organic,199
+481,T0096,feature_used,2025-11-10,Scale,Organic,599
+544,T0112,feature_used,2025-11-10,Scale,Organic,599
+600,T0121,signup,2025-11-10,Scale,Organic,599
+902,T0171,feature_used,2025-11-10,Growth,Referral,199
+1474,T0279,feature_used,2025-11-10,Growth,Paid Search,199
+1506,T0284,feature_used,2025-11-10,Starter,Referral,49
+1629,T0306,feature_used,2025-11-10,Scale,Direct,599
+1867,T0354,first_key_action,2025-11-10,Starter,Paid Search,49
+2065,T0397,churn,2025-11-10,Scale,Paid Search,0
+2394,T0472,feature_used,2025-11-10,Growth,Paid Search,199
+2412,T0477,signup,2025-11-10,Growth,Organic,199
+2419,T0479,signup,2025-11-10,Starter,Direct,49
+2447,T0482,first_key_action,2025-11-10,Starter,Organic,49
+184,T0048,signup,2025-11-11,Starter,Paid Search,49
+269,T0066,feature_used,2025-11-11,Starter,Organic,49
+357,T0082,feature_used,2025-11-11,Starter,Organic,49
+367,T0083,feature_used,2025-11-11,Scale,Paid Search,599
+522,T0108,feature_used,2025-11-11,Scale,Direct,599
+821,T0162,feature_used,2025-11-11,Growth,Paid Search,199
+890,T0168,feature_used,2025-11-11,Starter,Direct,49
+1292,T0247,signup,2025-11-11,Scale,Paid Search,599
+1395,T0269,feature_used,2025-11-11,Starter,Direct,49
+1536,T0288,feature_used,2025-11-11,Growth,Organic,199
+1709,T0322,signup,2025-11-11,Starter,Organic,49
+1726,T0326,signup,2025-11-11,Starter,Direct,49
+2003,T0388,feature_used,2025-11-11,Growth,Paid Search,199
+2413,T0477,onboarding_complete,2025-11-11,Growth,Organic,199
+601,T0121,onboarding_complete,2025-11-12,Scale,Organic,599
+693,T0138,churn,2025-11-12,Starter,Paid Search,0
+957,T0179,signup,2025-11-12,Growth,Organic,199
+1359,T0259,churn,2025-11-12,Starter,Organic,0
+1646,T0307,feature_used,2025-11-12,Scale,Direct,599
+1710,T0322,onboarding_complete,2025-11-12,Starter,Organic,49
+1727,T0326,onboarding_complete,2025-11-12,Starter,Direct,49
+2165,T0427,feature_used,2025-11-12,Scale,Referral,599
+2211,T0443,signup,2025-11-12,Growth,Paid Search,199
+2212,T0443,onboarding_complete,2025-11-12,Growth,Paid Search,199
+2417,T0478,signup,2025-11-12,Growth,Paid Search,199
+185,T0048,onboarding_complete,2025-11-13,Starter,Paid Search,49
+496,T0103,signup,2025-11-13,Scale,Referral,599
+497,T0103,onboarding_complete,2025-11-13,Scale,Referral,599
+624,T0127,feature_used,2025-11-13,Scale,Organic,599
+938,T0175,feature_used,2025-11-13,Growth,Organic,199
+1090,T0204,signup,2025-11-13,Starter,Paid Search,49
+1293,T0247,onboarding_complete,2025-11-13,Scale,Paid Search,599
+1948,T0376,churn,2025-11-13,Starter,Referral,0
+2175,T0428,feature_used,2025-11-13,Scale,Paid Search,599
+2276,T0452,churn,2025-11-13,Growth,Direct,0
+2420,T0479,onboarding_complete,2025-11-13,Starter,Direct,49
+595,T0120,feature_used,2025-11-14,Growth,Paid Search,199
+939,T0175,churn,2025-11-14,Growth,Organic,0
+958,T0179,onboarding_complete,2025-11-14,Growth,Organic,199
+1106,T0210,feature_used,2025-11-14,Scale,Paid Search,599
+1294,T0247,first_key_action,2025-11-14,Scale,Paid Search,599
+1406,T0272,feature_used,2025-11-14,Growth,Paid Search,199
+1489,T0280,signup,2025-11-14,Growth,Direct,199
+1490,T0280,onboarding_complete,2025-11-14,Growth,Direct,199
+2418,T0478,onboarding_complete,2025-11-14,Growth,Paid Search,199
+69,T0015,feature_used,2025-11-15,Growth,Organic,199
+358,T0082,churn,2025-11-15,Starter,Organic,0
+382,T0087,feature_used,2025-11-15,Growth,Organic,199
+546,T0113,signup,2025-11-15,Growth,Organic,199
+547,T0113,onboarding_complete,2025-11-15,Growth,Organic,199
+1132,T0213,signup,2025-11-15,Starter,Organic,49
+1207,T0232,feature_used,2025-11-15,Growth,Direct,199
+1734,T0328,feature_used,2025-11-15,Growth,Direct,199
+2270,T0451,feature_used,2025-11-15,Growth,Direct,199
+2421,T0479,first_key_action,2025-11-15,Starter,Direct,49
+182,T0047,feature_used,2025-11-16,Starter,Direct,49
+548,T0113,first_key_action,2025-11-16,Growth,Organic,199
+959,T0179,first_key_action,2025-11-16,Growth,Organic,199
+1080,T0201,feature_used,2025-11-16,Starter,Paid Search,49
+1263,T0239,feature_used,2025-11-16,Scale,Paid Search,599
+2030,T0393,feature_used,2025-11-16,Scale,Paid Search,599
+2213,T0443,first_key_action,2025-11-16,Growth,Paid Search,199
+2369,T0470,feature_used,2025-11-16,Starter,Direct,49
+2414,T0477,first_key_action,2025-11-16,Growth,Organic,199
+194,T0049,feature_used,2025-11-17,Scale,Organic,599
+229,T0055,feature_used,2025-11-17,Growth,Organic,199
+482,T0096,feature_used,2025-11-17,Scale,Organic,599
+545,T0112,churn,2025-11-17,Scale,Organic,0
+565,T0116,signup,2025-11-17,Growth,Organic,199
+566,T0116,onboarding_complete,2025-11-17,Growth,Organic,199
+612,T0125,signup,2025-11-17,Starter,Direct,49
+903,T0171,feature_used,2025-11-17,Growth,Referral,199
+972,T0182,signup,2025-11-17,Starter,Referral,49
+1475,T0279,feature_used,2025-11-17,Growth,Paid Search,199
+1491,T0280,first_key_action,2025-11-17,Growth,Direct,199
+1507,T0284,feature_used,2025-11-17,Starter,Referral,49
+1630,T0306,feature_used,2025-11-17,Scale,Direct,599
+1868,T0354,feature_used,2025-11-17,Starter,Paid Search,49
+2395,T0472,feature_used,2025-11-17,Growth,Paid Search,199
+2448,T0482,feature_used,2025-11-17,Starter,Organic,49
+270,T0066,feature_used,2025-11-18,Starter,Organic,49
+338,T0080,signup,2025-11-18,Growth,Organic,199
+368,T0083,feature_used,2025-11-18,Scale,Paid Search,599
+523,T0108,feature_used,2025-11-18,Scale,Direct,599
+822,T0162,feature_used,2025-11-18,Growth,Paid Search,199
+891,T0168,feature_used,2025-11-18,Starter,Direct,49
+1034,T0193,signup,2025-11-18,Growth,Referral,199
+1035,T0193,onboarding_complete,2025-11-18,Growth,Referral,199
+1081,T0201,churn,2025-11-18,Starter,Paid Search,0
+1396,T0269,feature_used,2025-11-18,Starter,Direct,49
+1537,T0288,feature_used,2025-11-18,Growth,Organic,199
+2004,T0388,feature_used,2025-11-18,Growth,Paid Search,199
+2176,T0428,churn,2025-11-18,Scale,Paid Search,0
+2396,T0472,churn,2025-11-18,Growth,Paid Search,0
+940,T0176,signup,2025-11-19,Starter,Referral,49
+973,T0182,onboarding_complete,2025-11-19,Starter,Referral,49
+1647,T0307,churn,2025-11-19,Scale,Direct,0
+2166,T0427,feature_used,2025-11-19,Scale,Referral,599
+204,T0051,signup,2025-11-20,Growth,Organic,199
+271,T0066,churn,2025-11-20,Starter,Organic,0
+339,T0080,onboarding_complete,2025-11-20,Growth,Organic,199
+567,T0116,first_key_action,2025-11-20,Growth,Organic,199
+613,T0125,onboarding_complete,2025-11-20,Starter,Direct,49
+625,T0127,feature_used,2025-11-20,Scale,Organic,599
+694,T0139,signup,2025-11-20,Growth,Paid Search,199
+904,T0171,churn,2025-11-20,Growth,Referral,0
+1492,T0280,churn,2025-11-20,Growth,Direct,0
+596,T0120,feature_used,2025-11-21,Growth,Paid Search,199
+1107,T0210,feature_used,2025-11-21,Scale,Paid Search,599
+1197,T0230,signup,2025-11-21,Growth,Paid Search,199
+1295,T0247,feature_used,2025-11-21,Scale,Paid Search,599
+1321,T0253,signup,2025-11-21,Starter,Organic,49
+1407,T0272,feature_used,2025-11-21,Growth,Paid Search,199
+1578,T0295,signup,2025-11-21,Starter,Direct,49
+2249,T0448,signup,2025-11-21,Starter,Organic,49
+70,T0015,feature_used,2025-11-22,Growth,Organic,199
+383,T0087,feature_used,2025-11-22,Growth,Organic,199
+411,T0089,signup,2025-11-22,Growth,Organic,199
+412,T0089,onboarding_complete,2025-11-22,Growth,Organic,199
+941,T0176,onboarding_complete,2025-11-22,Starter,Referral,49
+1198,T0230,onboarding_complete,2025-11-22,Growth,Paid Search,199
+1208,T0232,feature_used,2025-11-22,Growth,Direct,199
+1735,T0328,feature_used,2025-11-22,Growth,Direct,199
+1753,T0330,signup,2025-11-22,Starter,Organic,49
+2192,T0435,signup,2025-11-22,Growth,Direct,199
+2193,T0435,onboarding_complete,2025-11-22,Growth,Direct,199
+2250,T0448,onboarding_complete,2025-11-22,Starter,Organic,49
+2271,T0451,feature_used,2025-11-22,Growth,Direct,199
+2422,T0479,feature_used,2025-11-22,Starter,Direct,49
+183,T0047,churn,2025-11-23,Starter,Direct,0
+549,T0113,feature_used,2025-11-23,Growth,Organic,199
+695,T0139,onboarding_complete,2025-11-23,Growth,Paid Search,199
+892,T0168,churn,2025-11-23,Starter,Direct,0
+960,T0179,feature_used,2025-11-23,Growth,Organic,199
+1026,T0191,signup,2025-11-23,Scale,Organic,599
+1264,T0239,feature_used,2025-11-23,Scale,Paid Search,599
+1579,T0295,onboarding_complete,2025-11-23,Starter,Direct,49
+1596,T0298,signup,2025-11-23,Starter,Paid Search,49
+1754,T0330,onboarding_complete,2025-11-23,Starter,Organic,49
+1919,T0371,signup,2025-11-23,Scale,Organic,599
+2031,T0393,feature_used,2025-11-23,Scale,Paid Search,599
+2214,T0443,feature_used,2025-11-23,Growth,Paid Search,199
+2370,T0470,feature_used,2025-11-23,Starter,Direct,49
+2415,T0477,feature_used,2025-11-23,Growth,Organic,199
+195,T0049,feature_used,2025-11-24,Scale,Organic,599
+230,T0055,feature_used,2025-11-24,Growth,Organic,199
+483,T0096,churn,2025-11-24,Scale,Organic,0
+492,T0101,signup,2025-11-24,Scale,Direct,599
+974,T0182,first_key_action,2025-11-24,Starter,Referral,49
+1476,T0279,feature_used,2025-11-24,Growth,Paid Search,199
+1508,T0284,feature_used,2025-11-24,Starter,Referral,49
+1580,T0295,first_key_action,2025-11-24,Starter,Direct,49
+1631,T0306,feature_used,2025-11-24,Scale,Direct,599
+1869,T0354,feature_used,2025-11-24,Starter,Paid Search,49
+2091,T0406,signup,2025-11-24,Growth,Paid Search,199
+2181,T0430,signup,2025-11-24,Starter,Organic,49
+2251,T0448,first_key_action,2025-11-24,Starter,Organic,49
+2449,T0482,feature_used,2025-11-24,Starter,Organic,49
+340,T0080,first_key_action,2025-11-25,Growth,Organic,199
+369,T0083,feature_used,2025-11-25,Scale,Paid Search,599
+524,T0108,feature_used,2025-11-25,Scale,Direct,599
+823,T0162,feature_used,2025-11-25,Growth,Paid Search,199
+1027,T0191,onboarding_complete,2025-11-25,Scale,Organic,599
+1097,T0209,signup,2025-11-25,Starter,Direct,49
+1397,T0269,feature_used,2025-11-25,Starter,Direct,49
+1538,T0288,feature_used,2025-11-25,Growth,Organic,199
+1920,T0371,onboarding_complete,2025-11-25,Scale,Organic,599
+2005,T0388,feature_used,2025-11-25,Growth,Paid Search,199
+493,T0101,onboarding_complete,2025-11-26,Scale,Direct,599
+696,T0139,first_key_action,2025-11-26,Growth,Paid Search,199
+1017,T0190,signup,2025-11-26,Growth,Organic,199
+1398,T0269,churn,2025-11-26,Starter,Direct,0
+1757,T0332,signup,2025-11-26,Starter,Organic,49
+2066,T0398,signup,2025-11-26,Growth,Referral,199
+2092,T0406,onboarding_complete,2025-11-26,Growth,Paid Search,199
+2167,T0427,feature_used,2025-11-26,Scale,Referral,599
+568,T0116,feature_used,2025-11-27,Growth,Organic,199
+626,T0127,feature_used,2025-11-27,Scale,Organic,599
+2168,T0427,churn,2025-11-27,Scale,Referral,0
+2272,T0451,churn,2025-11-27,Growth,Direct,0
+2450,T0482,churn,2025-11-27,Starter,Organic,0
+597,T0120,feature_used,2025-11-28,Growth,Paid Search,199
+1069,T0200,signup,2025-11-28,Scale,Referral,599
+1098,T0209,onboarding_complete,2025-11-28,Starter,Direct,49
+1108,T0210,feature_used,2025-11-28,Scale,Paid Search,599
+1296,T0247,feature_used,2025-11-28,Scale,Paid Search,599
+1408,T0272,feature_used,2025-11-28,Growth,Paid Search,199
+2252,T0448,churn,2025-11-28,Starter,Organic,0
+2416,T0477,churn,2025-11-28,Growth,Organic,0
+71,T0015,feature_used,2025-11-29,Growth,Organic,199
+231,T0055,churn,2025-11-29,Growth,Organic,0
+384,T0087,feature_used,2025-11-29,Growth,Organic,199
+655,T0135,signup,2025-11-29,Starter,Direct,49
+1018,T0190,onboarding_complete,2025-11-29,Growth,Organic,199
+1019,T0190,first_key_action,2025-11-29,Growth,Organic,199
+1209,T0232,feature_used,2025-11-29,Growth,Direct,199
+1736,T0328,feature_used,2025-11-29,Growth,Direct,199
+1758,T0332,onboarding_complete,2025-11-29,Starter,Organic,49
+1921,T0371,first_key_action,2025-11-29,Scale,Organic,599
+2067,T0398,onboarding_complete,2025-11-29,Growth,Referral,199
+2423,T0479,feature_used,2025-11-29,Starter,Direct,49
+532,T0110,signup,2025-11-30,Starter,Organic,49
+550,T0113,feature_used,2025-11-30,Growth,Organic,199
+961,T0179,feature_used,2025-11-30,Growth,Organic,199
+1070,T0200,onboarding_complete,2025-11-30,Scale,Referral,599
+1265,T0239,feature_used,2025-11-30,Scale,Paid Search,599
+2032,T0393,feature_used,2025-11-30,Scale,Paid Search,599
+2215,T0443,feature_used,2025-11-30,Growth,Paid Search,199
+2371,T0470,feature_used,2025-11-30,Starter,Direct,49
+196,T0049,feature_used,2025-12-01,Scale,Organic,599
+533,T0110,onboarding_complete,2025-12-01,Starter,Organic,49
+975,T0182,feature_used,2025-12-01,Starter,Referral,49
+1444,T0276,signup,2025-12-01,Scale,Paid Search,599
+1477,T0279,feature_used,2025-12-01,Growth,Paid Search,199
+1509,T0284,feature_used,2025-12-01,Starter,Referral,49
+1581,T0295,feature_used,2025-12-01,Starter,Direct,49
+1632,T0306,feature_used,2025-12-01,Scale,Direct,599
+1870,T0354,feature_used,2025-12-01,Starter,Paid Search,49
+1939,T0373,signup,2025-12-01,Growth,Referral,199
+25,T0005,signup,2025-12-02,Growth,Referral,199
+48,T0011,signup,2025-12-02,Starter,Direct,49
+49,T0011,onboarding_complete,2025-12-02,Starter,Direct,49
+319,T0073,signup,2025-12-02,Growth,Referral,199
+341,T0080,feature_used,2025-12-02,Growth,Organic,199
+370,T0083,feature_used,2025-12-02,Scale,Paid Search,599
+525,T0108,feature_used,2025-12-02,Scale,Direct,599
+580,T0119,signup,2025-12-02,Starter,Referral,49
+656,T0135,onboarding_complete,2025-12-02,Starter,Direct,49
+824,T0162,feature_used,2025-12-02,Growth,Paid Search,199
+1539,T0288,feature_used,2025-12-02,Growth,Organic,199
+2006,T0388,feature_used,2025-12-02,Growth,Paid Search,199
+26,T0005,onboarding_complete,2025-12-03,Growth,Referral,199
+29,T0007,signup,2025-12-03,Starter,Organic,49
+30,T0007,onboarding_complete,2025-12-03,Starter,Organic,49
+371,T0083,churn,2025-12-03,Scale,Paid Search,0
+697,T0139,feature_used,2025-12-03,Growth,Paid Search,199
+1361,T0261,signup,2025-12-03,Starter,Paid Search,49
+1417,T0273,signup,2025-12-03,Starter,Paid Search,49
+569,T0116,feature_used,2025-12-04,Growth,Organic,199
+581,T0119,onboarding_complete,2025-12-04,Starter,Referral,49
+627,T0127,feature_used,2025-12-04,Scale,Organic,599
+1362,T0261,onboarding_complete,2025-12-04,Starter,Paid Search,49
+1445,T0276,onboarding_complete,2025-12-04,Scale,Paid Search,599
+320,T0073,onboarding_complete,2025-12-05,Growth,Referral,199
+598,T0120,feature_used,2025-12-05,Growth,Paid Search,199
+643,T0129,signup,2025-12-05,Growth,Paid Search,199
+1109,T0210,feature_used,2025-12-05,Scale,Paid Search,599
+1297,T0247,feature_used,2025-12-05,Scale,Paid Search,599
+1409,T0272,feature_used,2025-12-05,Growth,Paid Search,199
+1874,T0356,signup,2025-12-05,Starter,Referral,49
+1915,T0370,signup,2025-12-05,Growth,Paid Search,199
+1916,T0370,onboarding_complete,2025-12-05,Growth,Paid Search,199
+72,T0015,churn,2025-12-06,Growth,Organic,0
+385,T0087,feature_used,2025-12-06,Growth,Organic,199
+582,T0119,first_key_action,2025-12-06,Starter,Referral,49
+599,T0120,churn,2025-12-06,Growth,Paid Search,0
+1020,T0190,feature_used,2025-12-06,Growth,Organic,199
+1163,T0222,signup,2025-12-06,Starter,Direct,49
+1210,T0232,feature_used,2025-12-06,Growth,Direct,199
+1418,T0273,onboarding_complete,2025-12-06,Starter,Paid Search,49
+1497,T0283,signup,2025-12-06,Starter,Paid Search,49
+1737,T0328,feature_used,2025-12-06,Growth,Direct,199
+1922,T0371,feature_used,2025-12-06,Scale,Organic,599
+2424,T0479,feature_used,2025-12-06,Starter,Direct,49
+374,T0085,signup,2025-12-07,Starter,Paid Search,49
+551,T0113,churn,2025-12-07,Growth,Organic,0
+644,T0129,onboarding_complete,2025-12-07,Growth,Paid Search,199
+657,T0135,first_key_action,2025-12-07,Starter,Direct,49
+962,T0179,feature_used,2025-12-07,Growth,Organic,199
+1266,T0239,feature_used,2025-12-07,Scale,Paid Search,599
+1549,T0290,signup,2025-12-07,Growth,Referral,199
+1717,T0325,signup,2025-12-07,Growth,Organic,199
+1875,T0356,onboarding_complete,2025-12-07,Starter,Referral,49
+1917,T0370,first_key_action,2025-12-07,Growth,Paid Search,199
+2033,T0393,feature_used,2025-12-07,Scale,Paid Search,599
+2216,T0443,feature_used,2025-12-07,Growth,Paid Search,199
+2357,T0468,signup,2025-12-07,Starter,Referral,49
+2372,T0470,feature_used,2025-12-07,Starter,Direct,49
+197,T0049,feature_used,2025-12-08,Scale,Organic,599
+976,T0182,feature_used,2025-12-08,Starter,Referral,49
+1478,T0279,feature_used,2025-12-08,Growth,Paid Search,199
+1510,T0284,feature_used,2025-12-08,Starter,Referral,49
+1550,T0290,onboarding_complete,2025-12-08,Growth,Referral,199
+1582,T0295,churn,2025-12-08,Starter,Direct,0
+1633,T0306,feature_used,2025-12-08,Scale,Direct,599
+1871,T0354,feature_used,2025-12-08,Starter,Paid Search,49
+2046,T0394,signup,2025-12-08,Growth,Paid Search,199
+321,T0073,first_key_action,2025-12-09,Growth,Referral,199
+342,T0080,feature_used,2025-12-09,Growth,Organic,199
+526,T0108,feature_used,2025-12-09,Scale,Direct,599
+825,T0162,feature_used,2025-12-09,Growth,Paid Search,199
+1540,T0288,feature_used,2025-12-09,Growth,Organic,199
+1856,T0350,signup,2025-12-09,Growth,Paid Search,199
+2007,T0388,feature_used,2025-12-09,Growth,Paid Search,199
+2047,T0394,onboarding_complete,2025-12-09,Growth,Paid Search,199
+2149,T0424,signup,2025-12-09,Starter,Referral,49
+2150,T0424,onboarding_complete,2025-12-09,Starter,Referral,49
+2205,T0440,signup,2025-12-09,Starter,Paid Search,49
+2295,T0456,signup,2025-12-09,Starter,Paid Search,49
+698,T0139,feature_used,2025-12-10,Growth,Paid Search,199
+1718,T0325,onboarding_complete,2025-12-10,Growth,Organic,199
+1767,T0335,signup,2025-12-10,Scale,Referral,599
+570,T0116,feature_used,2025-12-11,Growth,Organic,199
+628,T0127,feature_used,2025-12-11,Scale,Organic,599
+867,T0166,signup,2025-12-11,Scale,Paid Search,599
+1419,T0273,first_key_action,2025-12-11,Starter,Paid Search,49
+1768,T0335,onboarding_complete,2025-12-11,Scale,Referral,599
+1872,T0354,churn,2025-12-11,Starter,Paid Search,0
+2151,T0424,first_key_action,2025-12-11,Starter,Referral,49
+2296,T0456,onboarding_complete,2025-12-11,Starter,Paid Search,49
+322,T0073,churn,2025-12-12,Growth,Referral,0
+868,T0166,onboarding_complete,2025-12-12,Scale,Paid Search,599
+869,T0166,first_key_action,2025-12-12,Scale,Paid Search,599
+1110,T0210,feature_used,2025-12-12,Scale,Paid Search,599
+1298,T0247,feature_used,2025-12-12,Scale,Paid Search,599
+1410,T0272,feature_used,2025-12-12,Growth,Paid Search,199
+1551,T0290,first_key_action,2025-12-12,Growth,Referral,199
+2206,T0440,onboarding_complete,2025-12-12,Starter,Paid Search,49
+2400,T0475,signup,2025-12-12,Growth,Paid Search,199
+2401,T0475,onboarding_complete,2025-12-12,Growth,Paid Search,199
+386,T0087,feature_used,2025-12-13,Growth,Organic,199
+583,T0119,feature_used,2025-12-13,Starter,Referral,49
+1021,T0190,feature_used,2025-12-13,Growth,Organic,199
+1211,T0232,feature_used,2025-12-13,Growth,Direct,199
+1738,T0328,feature_used,2025-12-13,Growth,Direct,199
+1918,T0370,churn,2025-12-13,Growth,Paid Search,0
+1923,T0371,feature_used,2025-12-13,Scale,Organic,599
+1988,T0385,signup,2025-12-13,Starter,Organic,49
+2425,T0479,feature_used,2025-12-13,Starter,Direct,49
+658,T0135,feature_used,2025-12-14,Starter,Direct,49
+963,T0179,feature_used,2025-12-14,Growth,Organic,199
+1267,T0239,feature_used,2025-12-14,Scale,Paid Search,599
+1719,T0325,first_key_action,2025-12-14,Growth,Organic,199
+2008,T0388,churn,2025-12-14,Growth,Paid Search,0
+2034,T0393,feature_used,2025-12-14,Scale,Paid Search,599
+2048,T0394,first_key_action,2025-12-14,Growth,Paid Search,199
+2217,T0443,feature_used,2025-12-14,Growth,Paid Search,199
+2373,T0470,feature_used,2025-12-14,Starter,Direct,49
+175,T0045,signup,2025-12-15,Growth,Direct,199
+198,T0049,feature_used,2025-12-15,Scale,Organic,599
+645,T0130,signup,2025-12-15,Starter,Paid Search,49
+646,T0130,onboarding_complete,2025-12-15,Starter,Paid Search,49
+977,T0182,feature_used,2025-12-15,Starter,Referral,49
+1479,T0279,feature_used,2025-12-15,Growth,Paid Search,199
+1511,T0284,feature_used,2025-12-15,Starter,Referral,49
+1634,T0306,feature_used,2025-12-15,Scale,Direct,599
+2297,T0456,first_key_action,2025-12-15,Starter,Paid Search,49
+2327,T0459,signup,2025-12-15,Starter,Organic,49
+343,T0080,feature_used,2025-12-16,Growth,Organic,199
+527,T0108,feature_used,2025-12-16,Scale,Direct,599
+826,T0162,feature_used,2025-12-16,Growth,Paid Search,199
+1541,T0288,feature_used,2025-12-16,Growth,Organic,199
+2328,T0459,onboarding_complete,2025-12-16,Starter,Organic,49
+265,T0065,signup,2025-12-17,Growth,Referral,199
+699,T0139,feature_used,2025-12-17,Growth,Paid Search,199
+1837,T0347,signup,2025-12-17,Scale,Referral,599
+1932,T0372,signup,2025-12-17,Starter,Referral,49
+2498,T0492,signup,2025-12-17,Starter,Direct,49
+571,T0116,feature_used,2025-12-18,Growth,Organic,199
+629,T0127,feature_used,2025-12-18,Scale,Organic,599
+1420,T0273,feature_used,2025-12-18,Starter,Paid Search,49
+1933,T0372,onboarding_complete,2025-12-18,Starter,Referral,49
+2152,T0424,feature_used,2025-12-18,Starter,Referral,49
+2195,T0437,signup,2025-12-18,Growth,Organic,199
+2374,T0470,churn,2025-12-18,Starter,Direct,0
+375,T0086,signup,2025-12-19,Starter,Paid Search,49
+376,T0086,onboarding_complete,2025-12-19,Starter,Paid Search,49
+614,T0126,signup,2025-12-19,Growth,Paid Search,199
+870,T0166,feature_used,2025-12-19,Scale,Paid Search,599
+1111,T0210,feature_used,2025-12-19,Scale,Paid Search,599
+1195,T0229,signup,2025-12-19,Growth,Organic,199
+1299,T0247,feature_used,2025-12-19,Scale,Paid Search,599
+1411,T0272,feature_used,2025-12-19,Growth,Paid Search,199
+1552,T0290,feature_used,2025-12-19,Growth,Referral,199
+2356,T0467,signup,2025-12-19,Starter,Referral,49
+199,T0049,churn,2025-12-20,Scale,Organic,0
+387,T0087,feature_used,2025-12-20,Growth,Organic,199
+584,T0119,feature_used,2025-12-20,Starter,Referral,49
+1022,T0190,feature_used,2025-12-20,Growth,Organic,199
+1212,T0232,feature_used,2025-12-20,Growth,Direct,199
+1317,T0251,signup,2025-12-20,Starter,Paid Search,49
+1379,T0268,signup,2025-12-20,Starter,Organic,49
+1739,T0328,feature_used,2025-12-20,Growth,Direct,199
+1924,T0371,feature_used,2025-12-20,Scale,Organic,599
+2329,T0459,first_key_action,2025-12-20,Starter,Organic,49
+2426,T0479,feature_used,2025-12-20,Starter,Direct,49
+659,T0135,feature_used,2025-12-21,Starter,Direct,49
+703,T0140,signup,2025-12-21,Growth,Organic,199
+704,T0140,onboarding_complete,2025-12-21,Growth,Organic,199
+893,T0169,signup,2025-12-21,Starter,Direct,49
+964,T0179,feature_used,2025-12-21,Growth,Organic,199
+1268,T0239,feature_used,2025-12-21,Scale,Paid Search,599
+1380,T0268,onboarding_complete,2025-12-21,Starter,Organic,49
+1720,T0325,feature_used,2025-12-21,Growth,Organic,199
+2035,T0393,feature_used,2025-12-21,Scale,Paid Search,599
+2049,T0394,feature_used,2025-12-21,Growth,Paid Search,199
+2218,T0443,feature_used,2025-12-21,Growth,Paid Search,199
+2398,T0474,signup,2025-12-21,Starter,Organic,49
+2399,T0474,onboarding_complete,2025-12-21,Starter,Organic,49
+486,T0099,signup,2025-12-22,Starter,Direct,49
+978,T0182,feature_used,2025-12-22,Starter,Referral,49
+1196,T0229,onboarding_complete,2025-12-22,Growth,Organic,199
+1318,T0251,onboarding_complete,2025-12-22,Starter,Paid Search,49
+1353,T0257,signup,2025-12-22,Starter,Referral,49
+1480,T0279,feature_used,2025-12-22,Growth,Paid Search,199
+1512,T0284,feature_used,2025-12-22,Starter,Referral,49
+1635,T0306,feature_used,2025-12-22,Scale,Direct,599
+2298,T0456,feature_used,2025-12-22,Starter,Paid Search,49
+239,T0061,signup,2025-12-23,Growth,Referral,199
+344,T0080,feature_used,2025-12-23,Growth,Organic,199
+487,T0099,onboarding_complete,2025-12-23,Starter,Direct,49
+528,T0108,feature_used,2025-12-23,Scale,Direct,599
+705,T0140,first_key_action,2025-12-23,Growth,Organic,199
+827,T0162,feature_used,2025-12-23,Growth,Paid Search,199
+905,T0172,signup,2025-12-23,Growth,Paid Search,199
+1142,T0219,signup,2025-12-23,Starter,Organic,49
+1143,T0219,onboarding_complete,2025-12-23,Starter,Organic,49
+1322,T0254,signup,2025-12-23,Starter,Organic,49
+1542,T0288,feature_used,2025-12-23,Growth,Organic,199
+1878,T0358,signup,2025-12-23,Growth,Organic,199
+1879,T0358,onboarding_complete,2025-12-23,Growth,Organic,199
+1934,T0372,first_key_action,2025-12-23,Starter,Referral,49
+2154,T0425,signup,2025-12-23,Growth,Direct,199
+585,T0119,churn,2025-12-24,Starter,Referral,0
+700,T0139,feature_used,2025-12-24,Growth,Paid Search,199
+1144,T0220,signup,2025-12-24,Growth,Paid Search,199
+1323,T0254,onboarding_complete,2025-12-24,Starter,Organic,49
+1381,T0268,first_key_action,2025-12-24,Starter,Organic,49
+1880,T0358,first_key_action,2025-12-24,Growth,Organic,199
+2259,T0450,signup,2025-12-24,Starter,Organic,49
+2522,T0495,signup,2025-12-24,Scale,Paid Search,599
+572,T0116,feature_used,2025-12-25,Growth,Organic,199
+630,T0127,feature_used,2025-12-25,Scale,Organic,599
+1316,T0250,signup,2025-12-25,Starter,Organic,49
+1421,T0273,feature_used,2025-12-25,Starter,Paid Search,49
+2153,T0424,churn,2025-12-25,Starter,Referral,0
+2155,T0425,onboarding_complete,2025-12-25,Growth,Direct,199
+2260,T0450,onboarding_complete,2025-12-25,Starter,Organic,49
+2491,T0490,signup,2025-12-25,Starter,Organic,49
+2523,T0495,onboarding_complete,2025-12-25,Scale,Paid Search,599
+240,T0061,onboarding_complete,2025-12-26,Growth,Referral,199
+871,T0166,feature_used,2025-12-26,Scale,Paid Search,599
+906,T0172,onboarding_complete,2025-12-26,Growth,Paid Search,199
+1112,T0210,feature_used,2025-12-26,Scale,Paid Search,599
+1300,T0247,feature_used,2025-12-26,Scale,Paid Search,599
+1412,T0272,feature_used,2025-12-26,Growth,Paid Search,199
+1553,T0290,feature_used,2025-12-26,Growth,Referral,199
+1601,T0300,signup,2025-12-26,Growth,Organic,199
+1636,T0306,churn,2025-12-26,Scale,Direct,0
+2089,T0405,signup,2025-12-26,Scale,Organic,599
+2492,T0490,onboarding_complete,2025-12-26,Starter,Organic,49
+388,T0087,feature_used,2025-12-27,Growth,Organic,199
+1023,T0190,feature_used,2025-12-27,Growth,Organic,199
+1145,T0220,onboarding_complete,2025-12-27,Growth,Paid Search,199
+1213,T0232,feature_used,2025-12-27,Growth,Direct,199
+1278,T0243,signup,2025-12-27,Growth,Direct,199
+1279,T0243,onboarding_complete,2025-12-27,Growth,Direct,199
+1519,T0287,signup,2025-12-27,Starter,Direct,49
+1602,T0300,onboarding_complete,2025-12-27,Growth,Organic,199
+1740,T0328,feature_used,2025-12-27,Growth,Direct,199
+1912,T0368,signup,2025-12-27,Starter,Paid Search,49
+1925,T0371,feature_used,2025-12-27,Scale,Organic,599
+1956,T0380,signup,2025-12-27,Starter,Direct,49
+1957,T0380,onboarding_complete,2025-12-27,Starter,Direct,49
+2090,T0405,onboarding_complete,2025-12-27,Scale,Organic,599
+2330,T0459,feature_used,2025-12-27,Starter,Organic,49
+2427,T0479,feature_used,2025-12-27,Starter,Direct,49
+451,T0094,signup,2025-12-28,Scale,Paid Search,599
+488,T0099,first_key_action,2025-12-28,Starter,Direct,49
+513,T0105,signup,2025-12-28,Growth,Paid Search,199
+529,T0108,churn,2025-12-28,Scale,Direct,0
+660,T0135,feature_used,2025-12-28,Starter,Direct,49
+907,T0172,first_key_action,2025-12-28,Growth,Paid Search,199
+965,T0179,feature_used,2025-12-28,Growth,Organic,199
+1269,T0239,feature_used,2025-12-28,Scale,Paid Search,599
+1324,T0254,first_key_action,2025-12-28,Starter,Organic,49
+1721,T0325,feature_used,2025-12-28,Growth,Organic,199
+1881,T0358,churn,2025-12-28,Growth,Organic,0
+2036,T0393,feature_used,2025-12-28,Scale,Paid Search,599
+2050,T0394,churn,2025-12-28,Growth,Paid Search,0
+2219,T0443,feature_used,2025-12-28,Growth,Paid Search,199
+2242,T0446,signup,2025-12-28,Growth,Organic,199
+489,T0099,churn,2025-12-29,Starter,Direct,0
+979,T0182,feature_used,2025-12-29,Starter,Referral,49
+1481,T0279,feature_used,2025-12-29,Growth,Paid Search,199
+1513,T0284,feature_used,2025-12-29,Starter,Referral,49
+2299,T0456,feature_used,2025-12-29,Starter,Paid Search,49
+345,T0080,feature_used,2025-12-30,Growth,Organic,199
+452,T0094,onboarding_complete,2025-12-30,Scale,Paid Search,599
+490,T0100,signup,2025-12-30,Growth,Organic,199
+706,T0140,feature_used,2025-12-30,Growth,Organic,199
+828,T0162,feature_used,2025-12-30,Growth,Paid Search,199
+1004,T0187,signup,2025-12-30,Starter,Organic,49
+1135,T0215,signup,2025-12-30,Growth,Referral,199
+1158,T0221,signup,2025-12-30,Starter,Paid Search,49
+1520,T0287,onboarding_complete,2025-12-30,Starter,Direct,49
+1543,T0288,feature_used,2025-12-30,Growth,Organic,199
+1820,T0345,signup,2025-12-30,Starter,Paid Search,49
+1913,T0368,onboarding_complete,2025-12-30,Starter,Paid Search,49
+1935,T0372,feature_used,2025-12-30,Starter,Referral,49
+2243,T0446,onboarding_complete,2025-12-30,Growth,Organic,199
+98,T0021,signup,2025-12-31,Starter,Paid Search,49
+99,T0021,onboarding_complete,2025-12-31,Starter,Paid Search,49
+514,T0105,onboarding_complete,2025-12-31,Growth,Paid Search,199
+573,T0116,churn,2025-12-31,Growth,Organic,0
+606,T0124,signup,2025-12-31,Starter,Organic,49
+641,T0128,signup,2025-12-31,Starter,Referral,49
+642,T0128,onboarding_complete,2025-12-31,Starter,Referral,49
+701,T0139,feature_used,2025-12-31,Growth,Paid Search,199
+1005,T0187,onboarding_complete,2025-12-31,Starter,Organic,49
+1146,T0220,first_key_action,2025-12-31,Growth,Paid Search,199
+1199,T0231,signup,2025-12-31,Starter,Organic,49
+1382,T0268,feature_used,2025-12-31,Starter,Organic,49
+453,T0094,first_key_action,2026-01-01,Scale,Paid Search,599
+631,T0127,feature_used,2026-01-01,Scale,Organic,599
+702,T0139,churn,2026-01-01,Growth,Paid Search,0
+1133,T0214,signup,2026-01-01,Starter,Referral,49
+1422,T0273,feature_used,2026-01-01,Starter,Paid Search,49
+1603,T0300,first_key_action,2026-01-01,Growth,Organic,199
+1958,T0380,first_key_action,2026-01-01,Starter,Direct,49
+475,T0095,signup,2026-01-02,Starter,Paid Search,49
+491,T0100,onboarding_complete,2026-01-02,Growth,Organic,199
+872,T0166,feature_used,2026-01-02,Scale,Paid Search,599
+1113,T0210,feature_used,2026-01-02,Scale,Paid Search,599
+1159,T0221,onboarding_complete,2026-01-02,Starter,Paid Search,49
+1301,T0247,feature_used,2026-01-02,Scale,Paid Search,599
+1413,T0272,feature_used,2026-01-02,Growth,Paid Search,199
+1521,T0287,first_key_action,2026-01-02,Starter,Direct,49
+1554,T0290,feature_used,2026-01-02,Growth,Referral,199
+1821,T0345,onboarding_complete,2026-01-02,Starter,Paid Search,49
+2110,T0413,signup,2026-01-02,Scale,Referral,599
+2463,T0486,signup,2026-01-02,Starter,Organic,49
+100,T0021,first_key_action,2026-01-03,Starter,Paid Search,49
+330,T0077,signup,2026-01-03,Starter,Referral,49
+389,T0087,feature_used,2026-01-03,Growth,Organic,199
+607,T0124,onboarding_complete,2026-01-03,Starter,Organic,49
+682,T0136,signup,2026-01-03,Growth,Organic,199
+683,T0136,onboarding_complete,2026-01-03,Growth,Organic,199
+1024,T0190,feature_used,2026-01-03,Growth,Organic,199
+1214,T0232,feature_used,2026-01-03,Growth,Direct,199
+1544,T0288,churn,2026-01-03,Growth,Organic,0
+1741,T0328,churn,2026-01-03,Growth,Direct,0
+1759,T0333,signup,2026-01-03,Growth,Organic,199
+1926,T0371,feature_used,2026-01-03,Scale,Organic,599
+2331,T0459,feature_used,2026-01-03,Starter,Organic,49
+2428,T0479,feature_used,2026-01-03,Starter,Direct,49
+150,T0039,signup,2026-01-04,Starter,Direct,49
+336,T0079,signup,2026-01-04,Starter,Organic,49
+576,T0118,signup,2026-01-04,Growth,Direct,199
+661,T0135,feature_used,2026-01-04,Starter,Direct,49
+829,T0162,churn,2026-01-04,Growth,Paid Search,0
+908,T0172,feature_used,2026-01-04,Growth,Paid Search,199
+966,T0179,feature_used,2026-01-04,Growth,Organic,199
+1134,T0214,onboarding_complete,2026-01-04,Starter,Referral,49
+1270,T0239,feature_used,2026-01-04,Scale,Paid Search,599
+1325,T0254,feature_used,2026-01-04,Starter,Organic,49
+1722,T0325,feature_used,2026-01-04,Growth,Organic,199
+1959,T0380,churn,2026-01-04,Starter,Direct,0
+2037,T0393,feature_used,2026-01-04,Scale,Paid Search,599
+2220,T0443,feature_used,2026-01-04,Growth,Paid Search,199
+2244,T0446,first_key_action,2026-01-04,Growth,Organic,199
+331,T0077,onboarding_complete,2026-01-05,Starter,Referral,49
+476,T0095,onboarding_complete,2026-01-05,Starter,Paid Search,49
+684,T0136,first_key_action,2026-01-05,Growth,Organic,199
+980,T0182,feature_used,2026-01-05,Starter,Referral,49
+1025,T0190,churn,2026-01-05,Growth,Organic,0
+1160,T0221,first_key_action,2026-01-05,Starter,Paid Search,49
+1482,T0279,feature_used,2026-01-05,Growth,Paid Search,199
+1514,T0284,feature_used,2026-01-05,Starter,Referral,49
+1822,T0345,first_key_action,2026-01-05,Starter,Paid Search,49
+2097,T0409,signup,2026-01-05,Starter,Referral,49
+2098,T0409,onboarding_complete,2026-01-05,Starter,Referral,49
+2300,T0456,feature_used,2026-01-05,Starter,Paid Search,49
+346,T0080,feature_used,2026-01-06,Growth,Organic,199
+577,T0118,onboarding_complete,2026-01-06,Growth,Direct,199
+707,T0140,feature_used,2026-01-06,Growth,Organic,199
+1711,T0323,signup,2026-01-06,Starter,Paid Search,49
+1936,T0372,feature_used,2026-01-06,Starter,Referral,49
+2010,T0390,signup,2026-01-06,Starter,Organic,49
+2099,T0409,first_key_action,2026-01-06,Starter,Referral,49
+2108,T0412,signup,2026-01-06,Starter,Referral,49
+2452,T0484,signup,2026-01-06,Growth,Organic,199
+123,T0029,signup,2026-01-07,Scale,Paid Search,599
+124,T0029,onboarding_complete,2026-01-07,Scale,Paid Search,599
+151,T0039,onboarding_complete,2026-01-07,Starter,Direct,49
+337,T0079,onboarding_complete,2026-01-07,Starter,Organic,49
+608,T0124,first_key_action,2026-01-07,Starter,Organic,49
+967,T0179,churn,2026-01-07,Growth,Organic,0
+1147,T0220,feature_used,2026-01-07,Growth,Paid Search,199
+1273,T0240,signup,2026-01-07,Growth,Referral,199
+1383,T0268,feature_used,2026-01-07,Starter,Organic,49
+2011,T0390,onboarding_complete,2026-01-07,Starter,Organic,49
+2123,T0420,signup,2026-01-07,Growth,Paid Search,199
+205,T0052,signup,2026-01-08,Starter,Paid Search,49
+454,T0094,feature_used,2026-01-08,Scale,Paid Search,599
+632,T0127,feature_used,2026-01-08,Scale,Organic,599
+1028,T0192,signup,2026-01-08,Growth,Paid Search,199
+1423,T0273,feature_used,2026-01-08,Starter,Paid Search,49
+1446,T0277,signup,2026-01-08,Growth,Paid Search,199
+1515,T0284,churn,2026-01-08,Starter,Referral,0
+1604,T0300,feature_used,2026-01-08,Growth,Organic,199
+1665,T0312,signup,2026-01-08,Starter,Referral,49
+1666,T0312,onboarding_complete,2026-01-08,Starter,Referral,49
+1712,T0323,onboarding_complete,2026-01-08,Starter,Paid Search,49
+2079,T0401,signup,2026-01-08,Starter,Paid Search,49
+2453,T0484,onboarding_complete,2026-01-08,Growth,Organic,199
+332,T0077,first_key_action,2026-01-09,Starter,Referral,49
+578,T0118,first_key_action,2026-01-09,Growth,Direct,199
+873,T0166,feature_used,2026-01-09,Scale,Paid Search,599
+1114,T0210,feature_used,2026-01-09,Scale,Paid Search,599
+1302,T0247,feature_used,2026-01-09,Scale,Paid Search,599
+1414,T0272,feature_used,2026-01-09,Growth,Paid Search,199
+1522,T0287,feature_used,2026-01-09,Starter,Direct,49
+1555,T0290,feature_used,2026-01-09,Growth,Referral,199
+1667,T0312,first_key_action,2026-01-09,Starter,Referral,49
+2080,T0401,onboarding_complete,2026-01-09,Starter,Paid Search,49
+2109,T0412,onboarding_complete,2026-01-09,Starter,Referral,49
+2124,T0420,onboarding_complete,2026-01-09,Growth,Paid Search,199
+2341,T0463,signup,2026-01-09,Starter,Referral,49
+2454,T0484,first_key_action,2026-01-09,Growth,Organic,199
+2465,T0488,signup,2026-01-09,Starter,Organic,49
+2466,T0488,onboarding_complete,2026-01-09,Starter,Organic,49
+101,T0021,feature_used,2026-01-10,Starter,Paid Search,49
+206,T0052,onboarding_complete,2026-01-10,Starter,Paid Search,49
+333,T0077,churn,2026-01-10,Starter,Referral,0
+390,T0087,feature_used,2026-01-10,Growth,Organic,199
+1029,T0192,onboarding_complete,2026-01-10,Growth,Paid Search,199
+1030,T0192,first_key_action,2026-01-10,Growth,Paid Search,199
+1215,T0232,feature_used,2026-01-10,Growth,Direct,199
+1691,T0315,signup,2026-01-10,Starter,Organic,49
+1927,T0371,feature_used,2026-01-10,Scale,Organic,599
+2012,T0390,first_key_action,2026-01-10,Starter,Organic,49
+2234,T0445,signup,2026-01-10,Starter,Organic,49
+2332,T0459,feature_used,2026-01-10,Starter,Organic,49
+2429,T0479,feature_used,2026-01-10,Starter,Direct,49
+207,T0052,first_key_action,2026-01-11,Starter,Paid Search,49
+236,T0059,signup,2026-01-11,Starter,Paid Search,49
+662,T0135,feature_used,2026-01-11,Starter,Direct,49
+909,T0172,feature_used,2026-01-11,Growth,Paid Search,199
+1271,T0239,feature_used,2026-01-11,Scale,Paid Search,599
+1326,T0254,feature_used,2026-01-11,Starter,Organic,49
+1447,T0277,onboarding_complete,2026-01-11,Growth,Paid Search,199
+1448,T0277,first_key_action,2026-01-11,Growth,Paid Search,199
+1713,T0323,first_key_action,2026-01-11,Starter,Paid Search,49
+1723,T0325,feature_used,2026-01-11,Growth,Organic,199
+2038,T0393,feature_used,2026-01-11,Scale,Paid Search,599
+2221,T0443,churn,2026-01-11,Growth,Paid Search,0
+2245,T0446,feature_used,2026-01-11,Growth,Organic,199
+2307,T0457,signup,2026-01-11,Starter,Direct,49
+2475,T0489,signup,2026-01-11,Starter,Referral,49
+2499,T0493,signup,2026-01-11,Growth,Organic,199
+243,T0063,signup,2026-01-12,Starter,Organic,49
+685,T0136,churn,2026-01-12,Growth,Organic,0
+981,T0182,feature_used,2026-01-12,Starter,Referral,49
+1161,T0221,feature_used,2026-01-12,Starter,Paid Search,49
+1272,T0239,churn,2026-01-12,Scale,Paid Search,0
+1483,T0279,feature_used,2026-01-12,Growth,Paid Search,199
+1663,T0311,signup,2026-01-12,Starter,Direct,49
+1664,T0311,onboarding_complete,2026-01-12,Starter,Direct,49
+1823,T0345,feature_used,2026-01-12,Starter,Paid Search,49
+1857,T0351,signup,2026-01-12,Starter,Direct,49
+2081,T0401,first_key_action,2026-01-12,Starter,Paid Search,49
+2235,T0445,onboarding_complete,2026-01-12,Starter,Organic,49
+2301,T0456,feature_used,2026-01-12,Starter,Paid Search,49
+2342,T0463,onboarding_complete,2026-01-12,Starter,Referral,49
+2467,T0488,first_key_action,2026-01-12,Starter,Organic,49
+2476,T0489,onboarding_complete,2026-01-12,Starter,Referral,49
+2477,T0489,first_key_action,2026-01-12,Starter,Referral,49
+2530,T0499,signup,2026-01-12,Scale,Paid Search,599
+2531,T0499,onboarding_complete,2026-01-12,Scale,Paid Search,599
+347,T0080,feature_used,2026-01-13,Growth,Organic,199
+708,T0140,feature_used,2026-01-13,Growth,Organic,199
+748,T0147,signup,2026-01-13,Growth,Organic,199
+770,T0151,signup,2026-01-13,Starter,Referral,49
+771,T0151,onboarding_complete,2026-01-13,Starter,Referral,49
+839,T0164,signup,2026-01-13,Growth,Referral,199
+840,T0164,onboarding_complete,2026-01-13,Growth,Referral,199
+1755,T0331,signup,2026-01-13,Scale,Direct,599
+1937,T0372,feature_used,2026-01-13,Starter,Referral,49
+2100,T0409,feature_used,2026-01-13,Starter,Referral,49
+2125,T0420,first_key_action,2026-01-13,Growth,Paid Search,199
+2236,T0445,first_key_action,2026-01-13,Starter,Organic,49
+2500,T0493,onboarding_complete,2026-01-13,Growth,Organic,199
+2532,T0499,first_key_action,2026-01-13,Scale,Paid Search,599
+141,T0037,signup,2026-01-14,Starter,Referral,49
+142,T0037,onboarding_complete,2026-01-14,Starter,Referral,49
+244,T0063,onboarding_complete,2026-01-14,Starter,Organic,49
+609,T0124,feature_used,2026-01-14,Starter,Organic,49
+772,T0151,first_key_action,2026-01-14,Starter,Referral,49
+1148,T0220,feature_used,2026-01-14,Growth,Paid Search,199
+1289,T0245,signup,2026-01-14,Scale,Organic,599
+1384,T0268,feature_used,2026-01-14,Starter,Organic,49
+2246,T0446,churn,2026-01-14,Growth,Organic,0
+2308,T0457,onboarding_complete,2026-01-14,Starter,Direct,49
+455,T0094,feature_used,2026-01-15,Scale,Paid Search,599
+633,T0127,feature_used,2026-01-15,Scale,Organic,599
+749,T0147,onboarding_complete,2026-01-15,Growth,Organic,199
+1057,T0197,signup,2026-01-15,Starter,Organic,49
+1424,T0273,feature_used,2026-01-15,Starter,Paid Search,49
+1605,T0300,feature_used,2026-01-15,Growth,Organic,199
+2207,T0441,signup,2026-01-15,Starter,Referral,49
+2208,T0441,onboarding_complete,2026-01-15,Starter,Referral,49
+56,T0014,signup,2026-01-16,Growth,Referral,199
+245,T0063,first_key_action,2026-01-16,Starter,Organic,49
+579,T0118,churn,2026-01-16,Growth,Direct,0
+830,T0163,signup,2026-01-16,Starter,Paid Search,49
+841,T0164,first_key_action,2026-01-16,Growth,Referral,199
+874,T0166,feature_used,2026-01-16,Scale,Paid Search,599
+1115,T0210,feature_used,2026-01-16,Scale,Paid Search,599
+1162,T0221,churn,2026-01-16,Starter,Paid Search,0
+1303,T0247,feature_used,2026-01-16,Scale,Paid Search,599
+1415,T0272,feature_used,2026-01-16,Growth,Paid Search,199
+1523,T0287,feature_used,2026-01-16,Starter,Direct,49
+1556,T0290,feature_used,2026-01-16,Growth,Referral,199
+1668,T0312,feature_used,2026-01-16,Starter,Referral,49
+1756,T0331,onboarding_complete,2026-01-16,Scale,Direct,599
+2082,T0401,churn,2026-01-16,Starter,Paid Search,0
+2309,T0457,first_key_action,2026-01-16,Starter,Direct,49
+2455,T0484,feature_used,2026-01-16,Growth,Organic,199
+2520,T0494,signup,2026-01-16,Starter,Referral,49
+79,T0019,signup,2026-01-17,Growth,Referral,199
+102,T0021,feature_used,2026-01-17,Starter,Paid Search,49
+391,T0087,feature_used,2026-01-17,Growth,Organic,199
+436,T0092,signup,2026-01-17,Starter,Organic,49
+574,T0117,signup,2026-01-17,Starter,Referral,49
+750,T0147,first_key_action,2026-01-17,Growth,Organic,199
+773,T0151,churn,2026-01-17,Starter,Referral,0
+831,T0163,onboarding_complete,2026-01-17,Starter,Paid Search,49
+832,T0163,first_key_action,2026-01-17,Starter,Paid Search,49
+1031,T0192,feature_used,2026-01-17,Growth,Paid Search,199
+1058,T0197,onboarding_complete,2026-01-17,Starter,Organic,49
+1216,T0232,feature_used,2026-01-17,Growth,Direct,199
+1928,T0371,feature_used,2026-01-17,Scale,Organic,599
+2013,T0390,feature_used,2026-01-17,Starter,Organic,49
+2101,T0409,churn,2026-01-17,Starter,Referral,0
+2333,T0459,feature_used,2026-01-17,Starter,Organic,49
+2430,T0479,feature_used,2026-01-17,Starter,Direct,49
+2501,T0493,first_key_action,2026-01-17,Growth,Organic,199
+57,T0014,onboarding_complete,2026-01-18,Growth,Referral,199
+103,T0021,churn,2026-01-18,Starter,Paid Search,0
+160,T0041,signup,2026-01-18,Starter,Organic,49
+208,T0052,feature_used,2026-01-18,Starter,Paid Search,49
+663,T0135,feature_used,2026-01-18,Starter,Direct,49
+910,T0172,feature_used,2026-01-18,Growth,Paid Search,199
+1327,T0254,feature_used,2026-01-18,Starter,Organic,49
+1416,T0272,churn,2026-01-18,Growth,Paid Search,0
+1449,T0277,feature_used,2026-01-18,Growth,Paid Search,199
+1714,T0323,feature_used,2026-01-18,Starter,Paid Search,49
+1724,T0325,feature_used,2026-01-18,Growth,Organic,199
+1790,T0338,signup,2026-01-18,Starter,Referral,49
+2039,T0393,feature_used,2026-01-18,Scale,Paid Search,599
+2156,T0426,signup,2026-01-18,Growth,Organic,199
+982,T0182,feature_used,2026-01-19,Starter,Referral,49
+1363,T0262,signup,2026-01-19,Starter,Referral,49
+1484,T0279,feature_used,2026-01-19,Growth,Paid Search,199
+1516,T0285,signup,2026-01-19,Growth,Paid Search,199
+1824,T0345,feature_used,2026-01-19,Starter,Paid Search,49
+1938,T0372,churn,2026-01-19,Starter,Referral,0
+2119,T0417,signup,2026-01-19,Scale,Referral,599
+2157,T0426,onboarding_complete,2026-01-19,Growth,Organic,199
+2302,T0456,feature_used,2026-01-19,Starter,Paid Search,49
+2468,T0488,feature_used,2026-01-19,Starter,Organic,49
+2478,T0489,feature_used,2026-01-19,Starter,Referral,49
+2521,T0494,onboarding_complete,2026-01-19,Starter,Referral,49
+80,T0019,onboarding_complete,2026-01-20,Growth,Referral,199
+348,T0080,feature_used,2026-01-20,Growth,Organic,199
+437,T0092,onboarding_complete,2026-01-20,Starter,Organic,49
+575,T0117,onboarding_complete,2026-01-20,Starter,Referral,49
+709,T0140,feature_used,2026-01-20,Growth,Organic,199
+1225,T0235,signup,2026-01-20,Starter,Organic,49
+2126,T0420,feature_used,2026-01-20,Growth,Paid Search,199
+2158,T0426,first_key_action,2026-01-20,Growth,Organic,199
+2237,T0445,feature_used,2026-01-20,Starter,Organic,49
+2533,T0499,feature_used,2026-01-20,Scale,Paid Search,599
+58,T0014,first_key_action,2026-01-21,Growth,Referral,199
+119,T0027,signup,2026-01-21,Growth,Paid Search,199
+161,T0041,onboarding_complete,2026-01-21,Starter,Organic,49
+610,T0124,feature_used,2026-01-21,Starter,Organic,49
+1149,T0220,feature_used,2026-01-21,Growth,Paid Search,199
+1385,T0268,feature_used,2026-01-21,Starter,Organic,49
+1517,T0285,onboarding_complete,2026-01-21,Growth,Paid Search,199
+1940,T0374,signup,2026-01-21,Starter,Organic,49
+2070,T0400,signup,2026-01-21,Scale,Paid Search,599
+2159,T0426,churn,2026-01-21,Growth,Organic,0
+120,T0027,onboarding_complete,2026-01-22,Growth,Paid Search,199
+456,T0094,feature_used,2026-01-22,Scale,Paid Search,599
+563,T0115,signup,2026-01-22,Starter,Paid Search,49
+634,T0127,feature_used,2026-01-22,Scale,Organic,599
+768,T0149,signup,2026-01-22,Starter,Referral,49
+1226,T0235,onboarding_complete,2026-01-22,Starter,Organic,49
+1425,T0273,feature_used,2026-01-22,Starter,Paid Search,49
+1606,T0300,feature_used,2026-01-22,Growth,Organic,199
+1942,T0375,signup,2026-01-22,Growth,Organic,199
+2071,T0400,onboarding_complete,2026-01-22,Scale,Paid Search,599
+2147,T0422,signup,2026-01-22,Starter,Paid Search,49
+129,T0032,signup,2026-01-23,Growth,Direct,199
+162,T0041,first_key_action,2026-01-23,Starter,Organic,49
+246,T0063,feature_used,2026-01-23,Starter,Organic,49
+294,T0070,signup,2026-01-23,Scale,Paid Search,599
+721,T0144,signup,2026-01-23,Growth,Direct,199
+842,T0164,feature_used,2026-01-23,Growth,Referral,199
+875,T0166,feature_used,2026-01-23,Scale,Paid Search,599
+968,T0180,signup,2026-01-23,Starter,Direct,49
+983,T0182,churn,2026-01-23,Starter,Referral,0
+1116,T0210,feature_used,2026-01-23,Scale,Paid Search,599
+1304,T0247,feature_used,2026-01-23,Scale,Paid Search,599
+1524,T0287,feature_used,2026-01-23,Starter,Direct,49
+1557,T0290,feature_used,2026-01-23,Growth,Referral,199
+1669,T0312,feature_used,2026-01-23,Starter,Referral,49
+1715,T0323,churn,2026-01-23,Starter,Paid Search,0
+1941,T0374,onboarding_complete,2026-01-23,Starter,Organic,49
+2310,T0457,feature_used,2026-01-23,Starter,Direct,49
+2336,T0460,signup,2026-01-23,Growth,Direct,199
+2375,T0471,signup,2026-01-23,Starter,Organic,49
+2456,T0484,feature_used,2026-01-23,Growth,Organic,199
+127,T0031,signup,2026-01-24,Starter,Paid Search,49
+209,T0052,churn,2026-01-24,Starter,Paid Search,0
+392,T0087,feature_used,2026-01-24,Growth,Organic,199
+751,T0147,feature_used,2026-01-24,Growth,Organic,199
+833,T0163,feature_used,2026-01-24,Starter,Paid Search,49
+1032,T0192,feature_used,2026-01-24,Growth,Paid Search,199
+1217,T0232,feature_used,2026-01-24,Growth,Direct,199
+1227,T0235,first_key_action,2026-01-24,Starter,Organic,49
+1929,T0371,feature_used,2026-01-24,Scale,Organic,599
+1943,T0375,onboarding_complete,2026-01-24,Growth,Organic,199
+2014,T0390,feature_used,2026-01-24,Starter,Organic,49
+2334,T0459,feature_used,2026-01-24,Starter,Organic,49
+2376,T0471,onboarding_complete,2026-01-24,Starter,Organic,49
+2431,T0479,feature_used,2026-01-24,Starter,Direct,49
+2502,T0493,feature_used,2026-01-24,Growth,Organic,199
+130,T0032,onboarding_complete,2026-01-25,Growth,Direct,199
+295,T0070,onboarding_complete,2026-01-25,Scale,Paid Search,599
+564,T0115,onboarding_complete,2026-01-25,Starter,Paid Search,49
+651,T0133,signup,2026-01-25,Starter,Paid Search,49
+652,T0133,onboarding_complete,2026-01-25,Starter,Paid Search,49
+664,T0135,feature_used,2026-01-25,Starter,Direct,49
+722,T0144,onboarding_complete,2026-01-25,Growth,Direct,199
+723,T0144,first_key_action,2026-01-25,Growth,Direct,199
+911,T0172,feature_used,2026-01-25,Growth,Paid Search,199
+969,T0180,onboarding_complete,2026-01-25,Starter,Direct,49
+1141,T0218,signup,2026-01-25,Growth,Organic,199
+1328,T0254,feature_used,2026-01-25,Starter,Organic,49
+1337,T0255,signup,2026-01-25,Growth,Referral,199
+1386,T0268,churn,2026-01-25,Starter,Organic,0
+1450,T0277,feature_used,2026-01-25,Growth,Paid Search,199
+1725,T0325,churn,2026-01-25,Growth,Organic,0
+1838,T0348,signup,2026-01-25,Scale,Paid Search,599
+1839,T0348,onboarding_complete,2026-01-25,Scale,Paid Search,599
+2019,T0392,signup,2026-01-25,Growth,Organic,199
+2020,T0392,onboarding_complete,2026-01-25,Growth,Organic,199
+2040,T0393,feature_used,2026-01-25,Scale,Paid Search,599
+2072,T0400,first_key_action,2026-01-25,Scale,Paid Search,599
+2337,T0460,onboarding_complete,2026-01-25,Growth,Direct,199
+300,T0072,signup,2026-01-26,Growth,Direct,199
+349,T0080,churn,2026-01-26,Growth,Organic,0
+611,T0124,churn,2026-01-26,Starter,Organic,0
+1485,T0279,feature_used,2026-01-26,Growth,Paid Search,199
+1791,T0339,signup,2026-01-26,Growth,Referral,199
+1792,T0339,onboarding_complete,2026-01-26,Growth,Referral,199
+1825,T0345,feature_used,2026-01-26,Starter,Paid Search,49
+2303,T0456,feature_used,2026-01-26,Starter,Paid Search,49
+2464,T0487,signup,2026-01-26,Scale,Paid Search,599
+2469,T0488,feature_used,2026-01-26,Starter,Organic,49
+2479,T0489,feature_used,2026-01-26,Starter,Referral,49
+2534,T0499,churn,2026-01-26,Scale,Paid Search,0
+121,T0028,signup,2026-01-27,Growth,Organic,199
+122,T0028,onboarding_complete,2026-01-27,Growth,Organic,199
+128,T0031,onboarding_complete,2026-01-27,Starter,Paid Search,49
+301,T0072,onboarding_complete,2026-01-27,Growth,Direct,199
+710,T0140,feature_used,2026-01-27,Growth,Organic,199
+1338,T0255,onboarding_complete,2026-01-27,Growth,Referral,199
+2127,T0420,feature_used,2026-01-27,Growth,Paid Search,199
+2238,T0445,feature_used,2026-01-27,Starter,Organic,49
+59,T0014,feature_used,2026-01-28,Growth,Referral,199
+131,T0032,first_key_action,2026-01-28,Growth,Direct,199
+1038,T0195,signup,2026-01-28,Starter,Paid Search,49
+1124,T0211,signup,2026-01-28,Growth,Organic,199
+1150,T0220,feature_used,2026-01-28,Growth,Paid Search,199
+2377,T0471,first_key_action,2026-01-28,Starter,Organic,49
+296,T0070,first_key_action,2026-01-29,Scale,Paid Search,599
+457,T0094,feature_used,2026-01-29,Scale,Paid Search,599
+516,T0107,signup,2026-01-29,Starter,Direct,49
+635,T0127,feature_used,2026-01-29,Scale,Organic,599
+1033,T0192,churn,2026-01-29,Growth,Paid Search,0
+1125,T0211,onboarding_complete,2026-01-29,Growth,Organic,199
+1126,T0211,first_key_action,2026-01-29,Growth,Organic,199
+1426,T0273,feature_used,2026-01-29,Starter,Paid Search,49
+1607,T0300,feature_used,2026-01-29,Growth,Organic,199
+1840,T0348,first_key_action,2026-01-29,Scale,Paid Search,599
+2335,T0459,churn,2026-01-29,Starter,Organic,0
+163,T0041,feature_used,2026-01-30,Starter,Organic,49
+247,T0063,feature_used,2026-01-30,Starter,Organic,49
+325,T0075,signup,2026-01-30,Starter,Direct,49
+843,T0164,feature_used,2026-01-30,Growth,Referral,199
+876,T0166,feature_used,2026-01-30,Scale,Paid Search,599
+1117,T0210,feature_used,2026-01-30,Scale,Paid Search,599
+1305,T0247,feature_used,2026-01-30,Scale,Paid Search,599
+1339,T0255,first_key_action,2026-01-30,Growth,Referral,199
+1429,T0274,signup,2026-01-30,Starter,Organic,49
+1525,T0287,feature_used,2026-01-30,Starter,Direct,49
+1558,T0290,feature_used,2026-01-30,Growth,Referral,199
+1670,T0312,feature_used,2026-01-30,Starter,Referral,49
+2311,T0457,feature_used,2026-01-30,Starter,Direct,49
+2457,T0484,feature_used,2026-01-30,Growth,Organic,199
+393,T0087,feature_used,2026-01-31,Growth,Organic,199
+752,T0147,feature_used,2026-01-31,Growth,Organic,199
+834,T0163,feature_used,2026-01-31,Starter,Paid Search,49
+1039,T0195,onboarding_complete,2026-01-31,Starter,Paid Search,49
+1218,T0232,feature_used,2026-01-31,Growth,Direct,199
+1228,T0235,feature_used,2026-01-31,Starter,Organic,49
+1354,T0258,signup,2026-01-31,Starter,Organic,49
+1930,T0371,feature_used,2026-01-31,Scale,Organic,599
+2015,T0390,feature_used,2026-01-31,Starter,Organic,49
+2432,T0479,feature_used,2026-01-31,Starter,Direct,49
+2503,T0493,feature_used,2026-01-31,Growth,Organic,199
+302,T0072,first_key_action,2026-02-01,Growth,Direct,199
+517,T0107,onboarding_complete,2026-02-01,Starter,Direct,49
+647,T0131,signup,2026-02-01,Starter,Organic,49
+665,T0135,feature_used,2026-02-01,Starter,Direct,49
+724,T0144,feature_used,2026-02-01,Growth,Direct,199
+912,T0172,feature_used,2026-02-01,Growth,Paid Search,199
+1329,T0254,feature_used,2026-02-01,Starter,Organic,49
+1430,T0274,onboarding_complete,2026-02-01,Starter,Organic,49
+1451,T0277,feature_used,2026-02-01,Growth,Paid Search,199
+2041,T0393,feature_used,2026-02-01,Scale,Paid Search,599
+2073,T0400,feature_used,2026-02-01,Scale,Paid Search,599
+648,T0131,onboarding_complete,2026-02-02,Starter,Organic,49
+1486,T0279,feature_used,2026-02-02,Growth,Paid Search,199
+1826,T0345,feature_used,2026-02-02,Starter,Paid Search,49
+2304,T0456,feature_used,2026-02-02,Starter,Paid Search,49
+2470,T0488,feature_used,2026-02-02,Starter,Organic,49
+2480,T0489,feature_used,2026-02-02,Starter,Referral,49
+2528,T0498,signup,2026-02-02,Growth,Organic,199
+711,T0140,feature_used,2026-02-03,Growth,Organic,199
+1431,T0274,first_key_action,2026-02-03,Starter,Organic,49
+1931,T0371,churn,2026-02-03,Scale,Organic,0
+2113,T0415,signup,2026-02-03,Scale,Paid Search,599
+2128,T0420,feature_used,2026-02-03,Growth,Paid Search,199
+2239,T0445,feature_used,2026-02-03,Starter,Organic,49
+60,T0014,feature_used,2026-02-04,Growth,Referral,199
+132,T0032,feature_used,2026-02-04,Growth,Direct,199
+297,T0070,churn,2026-02-04,Scale,Paid Search,0
+1151,T0220,feature_used,2026-02-04,Growth,Paid Search,199
+2114,T0415,onboarding_complete,2026-02-04,Scale,Paid Search,599
+2378,T0471,feature_used,2026-02-04,Starter,Organic,49
+2529,T0498,onboarding_complete,2026-02-04,Growth,Organic,199
+323,T0074,signup,2026-02-05,Growth,Paid Search,199
+458,T0094,feature_used,2026-02-05,Scale,Paid Search,599
+636,T0127,feature_used,2026-02-05,Scale,Organic,599
+736,T0145,signup,2026-02-05,Growth,Paid Search,199
+737,T0145,onboarding_complete,2026-02-05,Growth,Paid Search,199
+991,T0184,signup,2026-02-05,Starter,Direct,49
+1040,T0195,first_key_action,2026-02-05,Starter,Paid Search,49
+1127,T0211,feature_used,2026-02-05,Growth,Organic,199
+1427,T0273,feature_used,2026-02-05,Starter,Paid Search,49
+1608,T0300,feature_used,2026-02-05,Growth,Organic,199
+1671,T0312,churn,2026-02-05,Starter,Referral,0
+1841,T0348,feature_used,2026-02-05,Scale,Paid Search,599
+2462,T0485,signup,2026-02-05,Starter,Direct,49
+164,T0041,churn,2026-02-06,Starter,Organic,0
+248,T0063,feature_used,2026-02-06,Starter,Organic,49
+844,T0164,feature_used,2026-02-06,Growth,Referral,199
+877,T0166,feature_used,2026-02-06,Scale,Paid Search,599
+1118,T0210,feature_used,2026-02-06,Scale,Paid Search,599
+1306,T0247,feature_used,2026-02-06,Scale,Paid Search,599
+1340,T0255,feature_used,2026-02-06,Growth,Referral,199
+1526,T0287,feature_used,2026-02-06,Starter,Direct,49
+1559,T0290,feature_used,2026-02-06,Growth,Referral,199
+2115,T0415,first_key_action,2026-02-06,Scale,Paid Search,599
+2182,T0431,signup,2026-02-06,Growth,Direct,199
+2312,T0457,feature_used,2026-02-06,Starter,Direct,49
+2458,T0484,feature_used,2026-02-06,Growth,Organic,199
+272,T0067,signup,2026-02-07,Growth,Direct,199
+273,T0067,onboarding_complete,2026-02-07,Growth,Direct,199
+394,T0087,feature_used,2026-02-07,Growth,Organic,199
+753,T0147,feature_used,2026-02-07,Growth,Organic,199
+835,T0163,feature_used,2026-02-07,Starter,Paid Search,49
+1219,T0232,feature_used,2026-02-07,Growth,Direct,199
+1229,T0235,feature_used,2026-02-07,Starter,Organic,49
+1858,T0352,signup,2026-02-07,Growth,Referral,199
+2016,T0390,feature_used,2026-02-07,Starter,Organic,49
+2433,T0479,feature_used,2026-02-07,Starter,Direct,49
+2504,T0493,feature_used,2026-02-07,Growth,Organic,199
+303,T0072,feature_used,2026-02-08,Growth,Direct,199
+324,T0074,onboarding_complete,2026-02-08,Growth,Paid Search,199
+534,T0111,signup,2026-02-08,Growth,Organic,199
+666,T0135,feature_used,2026-02-08,Starter,Direct,49
+719,T0143,signup,2026-02-08,Starter,Referral,49
+725,T0144,feature_used,2026-02-08,Growth,Direct,199
+913,T0172,feature_used,2026-02-08,Growth,Paid Search,199
+1330,T0254,feature_used,2026-02-08,Starter,Organic,49
+1347,T0256,signup,2026-02-08,Starter,Paid Search,49
+1452,T0277,feature_used,2026-02-08,Growth,Paid Search,199
+1616,T0303,signup,2026-02-08,Starter,Paid Search,49
+1859,T0352,onboarding_complete,2026-02-08,Growth,Referral,199
+2042,T0393,feature_used,2026-02-08,Scale,Paid Search,599
+2074,T0400,feature_used,2026-02-08,Scale,Paid Search,599
+738,T0145,first_key_action,2026-02-09,Growth,Paid Search,199
+860,T0165,signup,2026-02-09,Starter,Organic,49
+1348,T0256,onboarding_complete,2026-02-09,Starter,Paid Search,49
+1487,T0279,feature_used,2026-02-09,Growth,Paid Search,199
+1527,T0287,churn,2026-02-09,Starter,Direct,0
+1827,T0345,feature_used,2026-02-09,Starter,Paid Search,49
+2120,T0418,signup,2026-02-09,Starter,Organic,49
+2305,T0456,feature_used,2026-02-09,Starter,Paid Search,49
+2471,T0488,feature_used,2026-02-09,Starter,Organic,49
+2481,T0489,feature_used,2026-02-09,Starter,Referral,49
+224,T0054,signup,2026-02-10,Growth,Organic,199
+274,T0067,first_key_action,2026-02-10,Growth,Direct,199
+419,T0091,signup,2026-02-10,Growth,Direct,199
+535,T0111,onboarding_complete,2026-02-10,Growth,Organic,199
+712,T0140,feature_used,2026-02-10,Growth,Organic,199
+878,T0166,churn,2026-02-10,Scale,Paid Search,0
+1428,T0273,churn,2026-02-10,Starter,Paid Search,0
+1432,T0274,feature_used,2026-02-10,Starter,Organic,49
+1960,T0381,signup,2026-02-10,Starter,Paid Search,49
+2017,T0390,churn,2026-02-10,Starter,Organic,0
+2116,T0415,churn,2026-02-10,Scale,Paid Search,0
+2129,T0420,feature_used,2026-02-10,Growth,Paid Search,199
+2240,T0445,feature_used,2026-02-10,Starter,Organic,49
+2306,T0456,churn,2026-02-10,Starter,Paid Search,0
+1,T0001,signup,2026-02-11,Starter,Referral,49
+33,T0009,signup,2026-02-11,Growth,Organic,199
+34,T0009,onboarding_complete,2026-02-11,Growth,Organic,199
+35,T0009,first_key_action,2026-02-11,Growth,Organic,199
+61,T0014,feature_used,2026-02-11,Growth,Referral,199
+133,T0032,feature_used,2026-02-11,Growth,Direct,199
+720,T0143,onboarding_complete,2026-02-11,Starter,Referral,49
+1082,T0202,signup,2026-02-11,Starter,Organic,49
+1152,T0220,feature_used,2026-02-11,Growth,Paid Search,199
+1373,T0266,signup,2026-02-11,Scale,Organic,599
+1617,T0303,onboarding_complete,2026-02-11,Starter,Paid Search,49
+1961,T0381,onboarding_complete,2026-02-11,Starter,Paid Search,49
+2121,T0418,onboarding_complete,2026-02-11,Starter,Organic,49
+2379,T0471,feature_used,2026-02-11,Starter,Organic,49
+2524,T0496,signup,2026-02-11,Growth,Organic,199
+2,T0001,onboarding_complete,2026-02-12,Starter,Referral,49
+459,T0094,feature_used,2026-02-12,Scale,Paid Search,599
+637,T0127,feature_used,2026-02-12,Scale,Organic,599
+799,T0157,signup,2026-02-12,Starter,Organic,49
+861,T0165,onboarding_complete,2026-02-12,Starter,Organic,49
+1041,T0195,feature_used,2026-02-12,Starter,Paid Search,49
+1128,T0211,feature_used,2026-02-12,Growth,Organic,199
+1253,T0238,signup,2026-02-12,Scale,Paid Search,599
+1349,T0256,first_key_action,2026-02-12,Starter,Paid Search,49
+1488,T0279,churn,2026-02-12,Growth,Paid Search,0
+1609,T0300,feature_used,2026-02-12,Growth,Organic,199
+1842,T0348,feature_used,2026-02-12,Scale,Paid Search,599
+1860,T0352,first_key_action,2026-02-12,Growth,Referral,199
+1962,T0381,first_key_action,2026-02-12,Starter,Paid Search,49
+249,T0063,feature_used,2026-02-13,Starter,Organic,49
+420,T0091,onboarding_complete,2026-02-13,Growth,Direct,199
+845,T0164,feature_used,2026-02-13,Growth,Referral,199
+862,T0165,first_key_action,2026-02-13,Starter,Organic,49
+1119,T0210,feature_used,2026-02-13,Scale,Paid Search,599
+1307,T0247,feature_used,2026-02-13,Scale,Paid Search,599
+1341,T0255,feature_used,2026-02-13,Growth,Referral,199
+1374,T0266,onboarding_complete,2026-02-13,Scale,Organic,599
+1378,T0267,signup,2026-02-13,Starter,Referral,49
+1560,T0290,feature_used,2026-02-13,Growth,Referral,199
+1905,T0364,signup,2026-02-13,Starter,Organic,49
+1906,T0364,onboarding_complete,2026-02-13,Starter,Organic,49
+2313,T0457,feature_used,2026-02-13,Starter,Direct,49
+2459,T0484,feature_used,2026-02-13,Growth,Organic,199
+81,T0020,signup,2026-02-14,Starter,Direct,49
+395,T0087,feature_used,2026-02-14,Growth,Organic,199
+754,T0147,feature_used,2026-02-14,Growth,Organic,199
+812,T0161,signup,2026-02-14,Starter,Organic,49
+836,T0163,feature_used,2026-02-14,Starter,Paid Search,49
+1083,T0202,onboarding_complete,2026-02-14,Starter,Organic,49
+1220,T0232,feature_used,2026-02-14,Growth,Direct,199
+1230,T0235,feature_used,2026-02-14,Starter,Organic,49
+1280,T0244,signup,2026-02-14,Growth,Organic,199
+2183,T0432,signup,2026-02-14,Starter,Paid Search,49
+2434,T0479,feature_used,2026-02-14,Starter,Direct,49
+2505,T0493,feature_used,2026-02-14,Growth,Organic,199
+2525,T0496,onboarding_complete,2026-02-14,Growth,Organic,199
+82,T0020,onboarding_complete,2026-02-15,Starter,Direct,49
+304,T0072,feature_used,2026-02-15,Growth,Direct,199
+667,T0135,feature_used,2026-02-15,Starter,Direct,49
+726,T0144,feature_used,2026-02-15,Growth,Direct,199
+914,T0172,feature_used,2026-02-15,Growth,Paid Search,199
+1084,T0202,first_key_action,2026-02-15,Starter,Organic,49
+1088,T0203,signup,2026-02-15,Scale,Direct,599
+1331,T0254,feature_used,2026-02-15,Starter,Organic,49
+1453,T0277,feature_used,2026-02-15,Growth,Paid Search,199
+1493,T0281,signup,2026-02-15,Starter,Direct,49
+2043,T0393,feature_used,2026-02-15,Scale,Paid Search,599
+2075,T0400,feature_used,2026-02-15,Scale,Paid Search,599
+2184,T0432,onboarding_complete,2026-02-15,Starter,Paid Search,49
+2241,T0445,churn,2026-02-15,Starter,Organic,0
+653,T0134,signup,2026-02-16,Growth,Organic,199
+739,T0145,feature_used,2026-02-16,Growth,Paid Search,199
+1089,T0203,onboarding_complete,2026-02-16,Scale,Direct,599
+1828,T0345,feature_used,2026-02-16,Starter,Paid Search,49
+2472,T0488,feature_used,2026-02-16,Starter,Organic,49
+2482,T0489,feature_used,2026-02-16,Starter,Referral,49
+83,T0020,first_key_action,2026-02-17,Starter,Direct,49
+275,T0067,feature_used,2026-02-17,Growth,Direct,199
+713,T0140,feature_used,2026-02-17,Growth,Organic,199
+813,T0161,onboarding_complete,2026-02-17,Starter,Organic,49
+1221,T0232,churn,2026-02-17,Growth,Direct,0
+1281,T0244,onboarding_complete,2026-02-17,Growth,Organic,199
+1282,T0244,first_key_action,2026-02-17,Growth,Organic,199
+1375,T0266,first_key_action,2026-02-17,Scale,Organic,599
+1433,T0274,feature_used,2026-02-17,Starter,Organic,49
+1494,T0281,onboarding_complete,2026-02-17,Starter,Direct,49
+2130,T0420,feature_used,2026-02-17,Growth,Paid Search,199
+36,T0009,feature_used,2026-02-18,Growth,Organic,199
+62,T0014,churn,2026-02-18,Growth,Referral,0
+134,T0032,feature_used,2026-02-18,Growth,Direct,199
+421,T0091,first_key_action,2026-02-18,Growth,Direct,199
+654,T0134,onboarding_complete,2026-02-18,Growth,Organic,199
+1153,T0220,feature_used,2026-02-18,Growth,Paid Search,199
+1231,T0235,churn,2026-02-18,Starter,Organic,0
+2380,T0471,feature_used,2026-02-18,Starter,Organic,49
+135,T0032,churn,2026-02-19,Growth,Direct,0
+460,T0094,feature_used,2026-02-19,Scale,Paid Search,599
+638,T0127,feature_used,2026-02-19,Scale,Organic,599
+769,T0150,signup,2026-02-19,Growth,Direct,199
+1042,T0195,feature_used,2026-02-19,Starter,Paid Search,49
+1129,T0211,feature_used,2026-02-19,Growth,Organic,199
+1308,T0247,churn,2026-02-19,Scale,Paid Search,0
+1350,T0256,feature_used,2026-02-19,Starter,Paid Search,49
+1610,T0300,feature_used,2026-02-19,Growth,Organic,199
+1843,T0348,feature_used,2026-02-19,Scale,Paid Search,599
+1861,T0352,feature_used,2026-02-19,Growth,Referral,199
+1963,T0381,feature_used,2026-02-19,Starter,Paid Search,49
+104,T0022,signup,2026-02-20,Growth,Paid Search,199
+250,T0063,feature_used,2026-02-20,Starter,Organic,49
+413,T0090,signup,2026-02-20,Growth,Paid Search,199
+846,T0164,feature_used,2026-02-20,Growth,Referral,199
+863,T0165,feature_used,2026-02-20,Starter,Organic,49
+1120,T0210,feature_used,2026-02-20,Scale,Paid Search,599
+1342,T0255,feature_used,2026-02-20,Growth,Referral,199
+1561,T0290,feature_used,2026-02-20,Growth,Referral,199
+1862,T0352,churn,2026-02-20,Growth,Referral,0
+2314,T0457,feature_used,2026-02-20,Starter,Direct,49
+2460,T0484,feature_used,2026-02-20,Growth,Organic,199
+3,T0002,signup,2026-02-21,Growth,Paid Search,199
+4,T0002,onboarding_complete,2026-02-21,Growth,Paid Search,199
+396,T0087,feature_used,2026-02-21,Growth,Organic,199
+414,T0090,onboarding_complete,2026-02-21,Growth,Paid Search,199
+515,T0106,signup,2026-02-21,Growth,Organic,199
+755,T0147,feature_used,2026-02-21,Growth,Organic,199
+837,T0163,feature_used,2026-02-21,Starter,Paid Search,49
+2354,T0466,signup,2026-02-21,Growth,Paid Search,199
+2355,T0466,onboarding_complete,2026-02-21,Growth,Paid Search,199
+2435,T0479,feature_used,2026-02-21,Starter,Direct,49
+2506,T0493,feature_used,2026-02-21,Growth,Organic,199
+5,T0002,first_key_action,2026-02-22,Growth,Paid Search,199
+105,T0022,onboarding_complete,2026-02-22,Growth,Paid Search,199
+305,T0072,feature_used,2026-02-22,Growth,Direct,199
+668,T0135,feature_used,2026-02-22,Starter,Direct,49
+727,T0144,feature_used,2026-02-22,Growth,Direct,199
+838,T0163,churn,2026-02-22,Starter,Paid Search,0
+915,T0172,feature_used,2026-02-22,Growth,Paid Search,199
+1015,T0189,signup,2026-02-22,Growth,Organic,199
+1085,T0202,feature_used,2026-02-22,Starter,Organic,49
+1332,T0254,feature_used,2026-02-22,Starter,Organic,49
+1454,T0277,feature_used,2026-02-22,Growth,Paid Search,199
+1597,T0299,signup,2026-02-22,Growth,Organic,199
+2044,T0393,feature_used,2026-02-22,Scale,Paid Search,599
+2076,T0400,feature_used,2026-02-22,Scale,Paid Search,599
+2185,T0433,signup,2026-02-22,Scale,Paid Search,599
+200,T0050,signup,2026-02-23,Growth,Referral,199
+740,T0145,feature_used,2026-02-23,Growth,Paid Search,199
+1245,T0237,signup,2026-02-23,Starter,Referral,49
+1598,T0299,onboarding_complete,2026-02-23,Growth,Organic,199
+1599,T0299,first_key_action,2026-02-23,Growth,Organic,199
+1829,T0345,feature_used,2026-02-23,Starter,Paid Search,49
+2283,T0454,signup,2026-02-23,Starter,Paid Search,49
+2473,T0488,feature_used,2026-02-23,Starter,Organic,49
+2483,T0489,feature_used,2026-02-23,Starter,Referral,49
+84,T0020,feature_used,2026-02-24,Starter,Direct,49
+276,T0067,feature_used,2026-02-24,Growth,Direct,199
+714,T0140,feature_used,2026-02-24,Growth,Organic,199
+1016,T0189,onboarding_complete,2026-02-24,Growth,Organic,199
+1283,T0244,feature_used,2026-02-24,Growth,Organic,199
+1376,T0266,feature_used,2026-02-24,Scale,Organic,599
+1434,T0274,feature_used,2026-02-24,Starter,Organic,49
+1569,T0292,signup,2026-02-24,Starter,Referral,49
+1600,T0299,churn,2026-02-24,Growth,Organic,0
+1873,T0355,signup,2026-02-24,Starter,Referral,49
+1903,T0363,signup,2026-02-24,Starter,Organic,49
+2131,T0420,feature_used,2026-02-24,Growth,Paid Search,199
+2284,T0454,onboarding_complete,2026-02-24,Starter,Paid Search,49
+2461,T0484,churn,2026-02-24,Growth,Organic,0
+37,T0009,feature_used,2026-02-25,Growth,Organic,199
+201,T0050,onboarding_complete,2026-02-25,Growth,Referral,199
+422,T0091,feature_used,2026-02-25,Growth,Direct,199
+879,T0167,signup,2026-02-25,Starter,Direct,49
+880,T0167,onboarding_complete,2026-02-25,Starter,Direct,49
+918,T0173,signup,2026-02-25,Scale,Paid Search,599
+919,T0173,onboarding_complete,2026-02-25,Scale,Paid Search,599
+1130,T0211,churn,2026-02-25,Growth,Organic,0
+1154,T0220,feature_used,2026-02-25,Growth,Paid Search,199
+1290,T0246,signup,2026-02-25,Scale,Paid Search,599
+1291,T0246,onboarding_complete,2026-02-25,Scale,Paid Search,599
+1545,T0289,signup,2026-02-25,Starter,Organic,49
+1546,T0289,onboarding_complete,2026-02-25,Starter,Organic,49
+1760,T0334,signup,2026-02-25,Scale,Paid Search,599
+1904,T0363,onboarding_complete,2026-02-25,Starter,Organic,49
+2045,T0393,churn,2026-02-25,Scale,Paid Search,0
+2111,T0414,signup,2026-02-25,Growth,Referral,199
+2381,T0471,feature_used,2026-02-25,Starter,Organic,49
+259,T0064,signup,2026-02-26,Starter,Direct,49
+415,T0090,first_key_action,2026-02-26,Growth,Paid Search,199
+461,T0094,feature_used,2026-02-26,Scale,Paid Search,599
+639,T0127,feature_used,2026-02-26,Scale,Organic,599
+1043,T0195,feature_used,2026-02-26,Starter,Paid Search,49
+1224,T0234,signup,2026-02-26,Growth,Organic,199
+1246,T0237,onboarding_complete,2026-02-26,Starter,Referral,49
+1351,T0256,feature_used,2026-02-26,Starter,Paid Search,49
+1611,T0300,feature_used,2026-02-26,Growth,Organic,199
+1761,T0334,onboarding_complete,2026-02-26,Scale,Paid Search,599
+1804,T0343,signup,2026-02-26,Growth,Direct,199
+1844,T0348,feature_used,2026-02-26,Scale,Paid Search,599
+1876,T0357,signup,2026-02-26,Growth,Direct,199
+1964,T0381,feature_used,2026-02-26,Starter,Paid Search,49
+2148,T0423,signup,2026-02-26,Starter,Paid Search,49
+2358,T0469,signup,2026-02-26,Growth,Paid Search,199
+251,T0063,feature_used,2026-02-27,Starter,Organic,49
+847,T0164,feature_used,2026-02-27,Growth,Referral,199
+864,T0165,feature_used,2026-02-27,Starter,Organic,49
+1121,T0210,feature_used,2026-02-27,Scale,Paid Search,599
+1343,T0255,feature_used,2026-02-27,Growth,Referral,199
+1547,T0289,first_key_action,2026-02-27,Starter,Organic,49
+1562,T0290,feature_used,2026-02-27,Growth,Referral,199
+2315,T0457,feature_used,2026-02-27,Starter,Direct,49
+2359,T0469,onboarding_complete,2026-02-27,Growth,Paid Search,199
+140,T0036,signup,2026-02-28,Starter,Direct,49
+397,T0087,feature_used,2026-02-28,Growth,Organic,199
+498,T0104,signup,2026-02-28,Scale,Paid Search,599
+499,T0104,onboarding_complete,2026-02-28,Scale,Paid Search,599
+500,T0104,first_key_action,2026-02-28,Scale,Paid Search,599
+756,T0147,feature_used,2026-02-28,Growth,Organic,199
+1061,T0199,signup,2026-02-28,Starter,Referral,49
+1799,T0342,signup,2026-02-28,Starter,Direct,49
+1805,T0343,onboarding_complete,2026-02-28,Growth,Direct,199
+1806,T0343,first_key_action,2026-02-28,Growth,Direct,199
+1877,T0357,onboarding_complete,2026-02-28,Growth,Direct,199
+1894,T0361,signup,2026-02-28,Starter,Organic,49
+2112,T0414,onboarding_complete,2026-02-28,Growth,Referral,199
+2285,T0454,first_key_action,2026-02-28,Starter,Paid Search,49
+2436,T0479,feature_used,2026-02-28,Starter,Direct,49
+2507,T0493,feature_used,2026-02-28,Growth,Organic,199
+6,T0002,feature_used,2026-03-01,Growth,Paid Search,199
+260,T0064,onboarding_complete,2026-03-01,Starter,Direct,49
+306,T0072,feature_used,2026-03-01,Growth,Direct,199
+669,T0135,feature_used,2026-03-01,Starter,Direct,49
+728,T0144,feature_used,2026-03-01,Growth,Direct,199
+916,T0172,feature_used,2026-03-01,Growth,Paid Search,199
+1086,T0202,feature_used,2026-03-01,Starter,Organic,49
+1333,T0254,feature_used,2026-03-01,Starter,Organic,49
+1352,T0256,churn,2026-03-01,Starter,Paid Search,0
+1455,T0277,feature_used,2026-03-01,Growth,Paid Search,199
+1548,T0289,churn,2026-03-01,Starter,Organic,0
+1777,T0337,signup,2026-03-01,Growth,Referral,199
+1778,T0337,onboarding_complete,2026-03-01,Growth,Referral,199
+2077,T0400,feature_used,2026-03-01,Scale,Paid Search,599
+2474,T0488,churn,2026-03-01,Starter,Organic,0
+202,T0050,first_key_action,2026-03-02,Growth,Referral,199
+715,T0140,churn,2026-03-02,Growth,Organic,0
+741,T0145,feature_used,2026-03-02,Growth,Paid Search,199
+746,T0146,signup,2026-03-02,Starter,Paid Search,49
+800,T0158,signup,2026-03-02,Growth,Direct,199
+920,T0173,first_key_action,2026-03-02,Scale,Paid Search,599
+1062,T0199,onboarding_complete,2026-03-02,Starter,Referral,49
+1319,T0252,signup,2026-03-02,Starter,Organic,49
+1377,T0266,churn,2026-03-02,Scale,Organic,0
+1779,T0337,first_key_action,2026-03-02,Growth,Referral,199
+1830,T0345,feature_used,2026-03-02,Starter,Paid Search,49
+1910,T0367,signup,2026-03-02,Scale,Paid Search,599
+2078,T0400,churn,2026-03-02,Scale,Paid Search,0
+2484,T0489,feature_used,2026-03-02,Starter,Referral,49
+40,T0010,signup,2026-03-03,Starter,Paid Search,49
+85,T0020,feature_used,2026-03-03,Starter,Direct,49
+261,T0064,first_key_action,2026-03-03,Starter,Direct,49
+277,T0067,feature_used,2026-03-03,Growth,Direct,199
+801,T0158,onboarding_complete,2026-03-03,Growth,Direct,199
+1247,T0237,first_key_action,2026-03-03,Starter,Referral,49
+1284,T0244,feature_used,2026-03-03,Growth,Organic,199
+1320,T0252,onboarding_complete,2026-03-03,Starter,Organic,49
+1435,T0274,feature_used,2026-03-03,Starter,Organic,49
+1762,T0334,first_key_action,2026-03-03,Scale,Paid Search,599
+1800,T0342,onboarding_complete,2026-03-03,Starter,Direct,49
+1801,T0342,first_key_action,2026-03-03,Starter,Direct,49
+1895,T0361,onboarding_complete,2026-03-03,Starter,Organic,49
+2132,T0420,feature_used,2026-03-03,Growth,Paid Search,199
+38,T0009,feature_used,2026-03-04,Growth,Organic,199
+423,T0091,feature_used,2026-03-04,Growth,Direct,199
+640,T0127,churn,2026-03-04,Scale,Organic,0
+917,T0172,churn,2026-03-04,Growth,Paid Search,0
+1155,T0220,feature_used,2026-03-04,Growth,Paid Search,199
+2009,T0389,signup,2026-03-04,Growth,Organic,199
+2382,T0471,feature_used,2026-03-04,Starter,Organic,49
+2493,T0491,signup,2026-03-04,Starter,Organic,49
+416,T0090,feature_used,2026-03-05,Growth,Paid Search,199
+462,T0094,feature_used,2026-03-05,Scale,Paid Search,599
+747,T0146,onboarding_complete,2026-03-05,Starter,Paid Search,49
+1044,T0195,feature_used,2026-03-05,Starter,Paid Search,49
+1087,T0202,churn,2026-03-05,Starter,Organic,0
+1612,T0300,feature_used,2026-03-05,Growth,Organic,199
+1845,T0348,feature_used,2026-03-05,Scale,Paid Search,599
+1911,T0367,onboarding_complete,2026-03-05,Scale,Paid Search,599
+1965,T0381,feature_used,2026-03-05,Starter,Paid Search,49
+41,T0010,onboarding_complete,2026-03-06,Starter,Paid Search,49
+252,T0063,feature_used,2026-03-06,Starter,Organic,49
+848,T0164,feature_used,2026-03-06,Growth,Referral,199
+865,T0165,feature_used,2026-03-06,Starter,Organic,49
+1006,T0188,signup,2026-03-06,Starter,Paid Search,49
+1007,T0188,onboarding_complete,2026-03-06,Starter,Paid Search,49
+1122,T0210,feature_used,2026-03-06,Scale,Paid Search,599
+1344,T0255,feature_used,2026-03-06,Growth,Referral,199
+1563,T0290,feature_used,2026-03-06,Growth,Referral,199
+1982,T0384,signup,2026-03-06,Growth,Paid Search,199
+2057,T0396,signup,2026-03-06,Scale,Organic,599
+2222,T0444,signup,2026-03-06,Growth,Direct,199
+2316,T0457,feature_used,2026-03-06,Starter,Direct,49
+42,T0010,first_key_action,2026-03-07,Starter,Paid Search,49
+203,T0050,churn,2026-03-07,Growth,Referral,0
+398,T0087,feature_used,2026-03-07,Growth,Organic,199
+501,T0104,feature_used,2026-03-07,Scale,Paid Search,599
+757,T0147,feature_used,2026-03-07,Growth,Organic,199
+802,T0158,first_key_action,2026-03-07,Growth,Direct,199
+1008,T0188,first_key_action,2026-03-07,Starter,Paid Search,49
+1063,T0199,first_key_action,2026-03-07,Starter,Referral,49
+1189,T0227,signup,2026-03-07,Growth,Paid Search,199
+1807,T0343,feature_used,2026-03-07,Growth,Direct,199
+1983,T0384,onboarding_complete,2026-03-07,Growth,Paid Search,199
+2223,T0444,onboarding_complete,2026-03-07,Growth,Direct,199
+2224,T0444,first_key_action,2026-03-07,Growth,Direct,199
+2277,T0453,signup,2026-03-07,Scale,Organic,599
+2278,T0453,onboarding_complete,2026-03-07,Scale,Organic,599
+2286,T0454,feature_used,2026-03-07,Starter,Paid Search,49
+2288,T0455,signup,2026-03-07,Starter,Organic,49
+2437,T0479,feature_used,2026-03-07,Starter,Direct,49
+2494,T0491,onboarding_complete,2026-03-07,Starter,Organic,49
+2508,T0493,feature_used,2026-03-07,Growth,Organic,199
+7,T0002,feature_used,2026-03-08,Growth,Paid Search,199
+307,T0072,feature_used,2026-03-08,Growth,Direct,199
+670,T0135,feature_used,2026-03-08,Starter,Direct,49
+729,T0144,feature_used,2026-03-08,Growth,Direct,199
+1334,T0254,feature_used,2026-03-08,Starter,Organic,49
+1456,T0277,feature_used,2026-03-08,Growth,Paid Search,199
+1672,T0313,signup,2026-03-08,Starter,Paid Search,49
+39,T0009,churn,2026-03-09,Growth,Organic,0
+742,T0145,feature_used,2026-03-09,Growth,Paid Search,199
+921,T0173,feature_used,2026-03-09,Scale,Paid Search,599
+1123,T0210,churn,2026-03-09,Scale,Paid Search,0
+1190,T0227,onboarding_complete,2026-03-09,Growth,Paid Search,199
+1401,T0271,signup,2026-03-09,Starter,Organic,49
+1673,T0313,onboarding_complete,2026-03-09,Starter,Paid Search,49
+1780,T0337,feature_used,2026-03-09,Growth,Referral,199
+1831,T0345,feature_used,2026-03-09,Starter,Paid Search,49
+1882,T0359,signup,2026-03-09,Starter,Paid Search,49
+1883,T0359,onboarding_complete,2026-03-09,Starter,Paid Search,49
+2196,T0438,signup,2026-03-09,Growth,Paid Search,199
+2485,T0489,feature_used,2026-03-09,Starter,Referral,49
+86,T0020,feature_used,2026-03-10,Starter,Direct,49
+241,T0062,signup,2026-03-10,Scale,Paid Search,599
+262,T0064,feature_used,2026-03-10,Starter,Direct,49
+278,T0067,feature_used,2026-03-10,Growth,Direct,199
+530,T0109,signup,2026-03-10,Starter,Direct,49
+1191,T0227,first_key_action,2026-03-10,Growth,Paid Search,199
+1248,T0237,feature_used,2026-03-10,Starter,Referral,49
+1285,T0244,feature_used,2026-03-10,Growth,Organic,199
+1436,T0274,feature_used,2026-03-10,Starter,Organic,49
+1763,T0334,feature_used,2026-03-10,Scale,Paid Search,599
+1802,T0342,feature_used,2026-03-10,Starter,Direct,49
+1884,T0359,first_key_action,2026-03-10,Starter,Paid Search,49
+1984,T0384,first_key_action,2026-03-10,Growth,Paid Search,199
+2133,T0420,feature_used,2026-03-10,Growth,Paid Search,199
+2289,T0455,onboarding_complete,2026-03-10,Starter,Organic,49
+210,T0053,signup,2026-03-11,Scale,Paid Search,599
+211,T0053,onboarding_complete,2026-03-11,Scale,Paid Search,599
+424,T0091,feature_used,2026-03-11,Growth,Direct,199
+531,T0109,onboarding_complete,2026-03-11,Starter,Direct,49
+866,T0165,churn,2026-03-11,Starter,Organic,0
+1156,T0220,feature_used,2026-03-11,Growth,Paid Search,199
+1613,T0300,churn,2026-03-11,Growth,Organic,0
+2197,T0439,signup,2026-03-11,Growth,Organic,199
+2198,T0439,onboarding_complete,2026-03-11,Growth,Organic,199
+2199,T0439,first_key_action,2026-03-11,Growth,Organic,199
+2279,T0453,first_key_action,2026-03-11,Scale,Organic,599
+2383,T0471,feature_used,2026-03-11,Starter,Organic,49
+2535,T0500,signup,2026-03-11,Starter,Organic,49
+2536,T0500,onboarding_complete,2026-03-11,Starter,Organic,49
+113,T0025,signup,2026-03-12,Growth,Organic,199
+212,T0053,first_key_action,2026-03-12,Scale,Paid Search,599
+242,T0062,onboarding_complete,2026-03-12,Scale,Paid Search,599
+417,T0090,feature_used,2026-03-12,Growth,Paid Search,199
+463,T0094,feature_used,2026-03-12,Scale,Paid Search,599
+787,T0155,signup,2026-03-12,Growth,Paid Search,199
+1045,T0195,feature_used,2026-03-12,Starter,Paid Search,49
+1157,T0220,churn,2026-03-12,Growth,Paid Search,0
+1402,T0271,onboarding_complete,2026-03-12,Starter,Organic,49
+1846,T0348,feature_used,2026-03-12,Scale,Paid Search,599
+1966,T0381,feature_used,2026-03-12,Starter,Paid Search,49
+2145,T0421,signup,2026-03-12,Growth,Organic,199
+2290,T0455,first_key_action,2026-03-12,Starter,Organic,49
+2495,T0491,first_key_action,2026-03-12,Starter,Organic,49
+114,T0025,onboarding_complete,2026-03-13,Growth,Organic,199
+253,T0063,feature_used,2026-03-13,Starter,Organic,49
+849,T0164,feature_used,2026-03-13,Growth,Referral,199
+1345,T0255,feature_used,2026-03-13,Growth,Referral,199
+1564,T0290,feature_used,2026-03-13,Growth,Referral,199
+1674,T0313,first_key_action,2026-03-13,Starter,Paid Search,49
+1972,T0383,signup,2026-03-13,Growth,Organic,199
+2146,T0421,onboarding_complete,2026-03-13,Growth,Organic,199
+2287,T0454,churn,2026-03-13,Starter,Paid Search,0
+2317,T0457,feature_used,2026-03-13,Starter,Direct,49
+43,T0010,feature_used,2026-03-14,Starter,Paid Search,49
+399,T0087,feature_used,2026-03-14,Growth,Organic,199
+438,T0093,signup,2026-03-14,Starter,Organic,49
+494,T0102,signup,2026-03-14,Starter,Paid Search,49
+502,T0104,feature_used,2026-03-14,Scale,Paid Search,599
+718,T0142,signup,2026-03-14,Growth,Organic,199
+758,T0147,feature_used,2026-03-14,Growth,Organic,199
+788,T0155,onboarding_complete,2026-03-14,Growth,Paid Search,199
+803,T0158,feature_used,2026-03-14,Growth,Direct,199
+1009,T0188,feature_used,2026-03-14,Starter,Paid Search,49
+1064,T0199,feature_used,2026-03-14,Starter,Referral,49
+1232,T0236,signup,2026-03-14,Growth,Direct,199
+1495,T0282,signup,2026-03-14,Growth,Paid Search,199
+1803,T0342,churn,2026-03-14,Starter,Direct,0
+1808,T0343,feature_used,2026-03-14,Growth,Direct,199
+1847,T0348,churn,2026-03-14,Scale,Paid Search,0
+1973,T0383,onboarding_complete,2026-03-14,Growth,Organic,199
+2225,T0444,feature_used,2026-03-14,Growth,Direct,199
+2438,T0479,feature_used,2026-03-14,Starter,Direct,49
+2509,T0493,feature_used,2026-03-14,Growth,Organic,199
+8,T0002,feature_used,2026-03-15,Growth,Paid Search,199
+19,T0003,signup,2026-03-15,Starter,Organic,49
+308,T0072,feature_used,2026-03-15,Growth,Direct,199
+495,T0102,onboarding_complete,2026-03-15,Starter,Paid Search,49
+671,T0135,feature_used,2026-03-15,Starter,Direct,49
+730,T0144,feature_used,2026-03-15,Growth,Direct,199
+1136,T0216,signup,2026-03-15,Starter,Referral,49
+1175,T0225,signup,2026-03-15,Starter,Referral,49
+1176,T0225,onboarding_complete,2026-03-15,Starter,Referral,49
+1177,T0225,first_key_action,2026-03-15,Starter,Referral,49
+1192,T0227,churn,2026-03-15,Growth,Paid Search,0
+1335,T0254,feature_used,2026-03-15,Starter,Organic,49
+1457,T0277,feature_used,2026-03-15,Growth,Paid Search,199
+1518,T0286,signup,2026-03-15,Starter,Organic,49
+418,T0090,churn,2026-03-16,Growth,Paid Search,0
+439,T0093,onboarding_complete,2026-03-16,Starter,Organic,49
+743,T0145,feature_used,2026-03-16,Growth,Paid Search,199
+774,T0152,signup,2026-03-16,Starter,Organic,49
+775,T0152,onboarding_complete,2026-03-16,Starter,Organic,49
+776,T0152,first_key_action,2026-03-16,Starter,Organic,49
+922,T0173,feature_used,2026-03-16,Scale,Paid Search,599
+970,T0181,signup,2026-03-16,Growth,Paid Search,199
+1496,T0282,onboarding_complete,2026-03-16,Growth,Paid Search,199
+1781,T0337,feature_used,2026-03-16,Growth,Referral,199
+1832,T0345,feature_used,2026-03-16,Starter,Paid Search,49
+1907,T0365,signup,2026-03-16,Growth,Paid Search,199
+1974,T0383,first_key_action,2026-03-16,Growth,Organic,199
+2486,T0489,feature_used,2026-03-16,Starter,Referral,49
+20,T0003,onboarding_complete,2026-03-17,Starter,Organic,49
+87,T0020,feature_used,2026-03-17,Starter,Direct,49
+263,T0064,feature_used,2026-03-17,Starter,Direct,49
+279,T0067,feature_used,2026-03-17,Growth,Direct,199
+1131,T0212,signup,2026-03-17,Starter,Organic,49
+1233,T0236,onboarding_complete,2026-03-17,Growth,Direct,199
+1249,T0237,feature_used,2026-03-17,Starter,Referral,49
+1286,T0244,feature_used,2026-03-17,Growth,Organic,199
+1336,T0254,churn,2026-03-17,Starter,Organic,0
+1437,T0274,feature_used,2026-03-17,Starter,Organic,49
+1764,T0334,feature_used,2026-03-17,Scale,Paid Search,599
+1885,T0359,feature_used,2026-03-17,Starter,Paid Search,49
+1908,T0365,onboarding_complete,2026-03-17,Growth,Paid Search,199
+1985,T0384,feature_used,2026-03-17,Growth,Paid Search,199
+2134,T0420,feature_used,2026-03-17,Growth,Paid Search,199
+425,T0091,feature_used,2026-03-18,Growth,Direct,199
+971,T0181,onboarding_complete,2026-03-18,Growth,Paid Search,199
+1234,T0236,first_key_action,2026-03-18,Growth,Direct,199
+1315,T0249,signup,2026-03-18,Starter,Paid Search,49
+1648,T0308,signup,2026-03-18,Starter,Direct,49
+2200,T0439,feature_used,2026-03-18,Growth,Organic,199
+2280,T0453,feature_used,2026-03-18,Scale,Organic,599
+2384,T0471,feature_used,2026-03-18,Starter,Organic,49
+213,T0053,feature_used,2026-03-19,Scale,Paid Search,599
+235,T0058,signup,2026-03-19,Starter,Organic,49
+464,T0094,feature_used,2026-03-19,Scale,Paid Search,599
+1046,T0195,feature_used,2026-03-19,Starter,Paid Search,49
+1346,T0255,churn,2026-03-19,Growth,Referral,0
+1649,T0308,onboarding_complete,2026-03-19,Starter,Direct,49
+1967,T0381,feature_used,2026-03-19,Starter,Paid Search,49
+2291,T0455,feature_used,2026-03-19,Starter,Organic,49
+2496,T0491,feature_used,2026-03-19,Starter,Organic,49
+254,T0063,feature_used,2026-03-20,Starter,Organic,49
+789,T0156,signup,2026-03-20,Starter,Referral,49
+850,T0164,feature_used,2026-03-20,Growth,Referral,199
+1565,T0290,feature_used,2026-03-20,Growth,Referral,199
+1572,T0294,signup,2026-03-20,Scale,Direct,599
+1573,T0294,onboarding_complete,2026-03-20,Scale,Direct,599
+1675,T0313,feature_used,2026-03-20,Starter,Paid Search,49
+2318,T0457,feature_used,2026-03-20,Starter,Direct,49
+44,T0010,feature_used,2026-03-21,Starter,Paid Search,49
+400,T0087,feature_used,2026-03-21,Growth,Organic,199
+440,T0093,first_key_action,2026-03-21,Starter,Organic,49
+503,T0104,feature_used,2026-03-21,Scale,Paid Search,599
+759,T0147,feature_used,2026-03-21,Growth,Organic,199
+804,T0158,feature_used,2026-03-21,Growth,Direct,199
+1010,T0188,feature_used,2026-03-21,Starter,Paid Search,49
+1065,T0199,feature_used,2026-03-21,Starter,Referral,49
+1809,T0343,feature_used,2026-03-21,Growth,Direct,199
+2226,T0444,feature_used,2026-03-21,Growth,Direct,199
+2439,T0479,feature_used,2026-03-21,Starter,Direct,49
+2497,T0491,churn,2026-03-21,Starter,Organic,0
+2510,T0493,feature_used,2026-03-21,Growth,Organic,199
+9,T0002,feature_used,2026-03-22,Growth,Paid Search,199
+309,T0072,feature_used,2026-03-22,Growth,Direct,199
+672,T0135,feature_used,2026-03-22,Starter,Direct,49
+731,T0144,feature_used,2026-03-22,Growth,Direct,199
+1178,T0225,feature_used,2026-03-22,Starter,Referral,49
+1458,T0277,feature_used,2026-03-22,Growth,Paid Search,199
+1567,T0291,signup,2026-03-22,Starter,Organic,49
+1585,T0297,signup,2026-03-22,Starter,Organic,49
+1650,T0308,first_key_action,2026-03-22,Starter,Direct,49
+1991,T0387,signup,2026-03-22,Starter,Direct,49
+1992,T0387,onboarding_complete,2026-03-22,Starter,Direct,49
+2087,T0404,signup,2026-03-22,Growth,Paid Search,199
+744,T0145,feature_used,2026-03-23,Growth,Paid Search,199
+777,T0152,feature_used,2026-03-23,Starter,Organic,49
+790,T0156,onboarding_complete,2026-03-23,Starter,Referral,49
+805,T0158,churn,2026-03-23,Growth,Direct,0
+923,T0173,feature_used,2026-03-23,Scale,Paid Search,599
+1566,T0290,churn,2026-03-23,Growth,Referral,0
+1782,T0337,feature_used,2026-03-23,Growth,Referral,199
+1833,T0345,feature_used,2026-03-23,Starter,Paid Search,49
+1975,T0383,feature_used,2026-03-23,Growth,Organic,199
+2088,T0404,onboarding_complete,2026-03-23,Growth,Paid Search,199
+2487,T0489,feature_used,2026-03-23,Starter,Referral,49
+88,T0020,feature_used,2026-03-24,Starter,Direct,49
+264,T0064,churn,2026-03-24,Starter,Direct,0
+280,T0067,feature_used,2026-03-24,Growth,Direct,199
+1250,T0237,feature_used,2026-03-24,Starter,Referral,49
+1287,T0244,feature_used,2026-03-24,Growth,Organic,199
+1438,T0274,feature_used,2026-03-24,Starter,Organic,49
+1568,T0291,onboarding_complete,2026-03-24,Starter,Organic,49
+1765,T0334,feature_used,2026-03-24,Scale,Paid Search,599
+1886,T0359,feature_used,2026-03-24,Starter,Paid Search,49
+1986,T0384,feature_used,2026-03-24,Growth,Paid Search,199
+2095,T0408,signup,2026-03-24,Starter,Paid Search,49
+2096,T0408,onboarding_complete,2026-03-24,Starter,Paid Search,49
+2135,T0420,feature_used,2026-03-24,Growth,Paid Search,199
+426,T0091,feature_used,2026-03-25,Growth,Direct,199
+552,T0114,signup,2026-03-25,Growth,Organic,199
+791,T0156,first_key_action,2026-03-25,Starter,Referral,49
+1235,T0236,feature_used,2026-03-25,Growth,Direct,199
+1288,T0244,churn,2026-03-25,Growth,Organic,0
+1574,T0294,first_key_action,2026-03-25,Scale,Direct,599
+1586,T0297,onboarding_complete,2026-03-25,Starter,Organic,49
+2201,T0439,feature_used,2026-03-25,Growth,Organic,199
+2281,T0453,feature_used,2026-03-25,Scale,Organic,599
+2385,T0471,feature_used,2026-03-25,Starter,Organic,49
+2397,T0473,signup,2026-03-25,Starter,Organic,49
+21,T0004,signup,2026-03-26,Starter,Paid Search,49
+73,T0016,signup,2026-03-26,Starter,Organic,49
+111,T0024,signup,2026-03-26,Scale,Paid Search,599
+112,T0024,onboarding_complete,2026-03-26,Scale,Paid Search,599
+214,T0053,feature_used,2026-03-26,Scale,Paid Search,599
+465,T0094,feature_used,2026-03-26,Scale,Paid Search,599
+745,T0145,churn,2026-03-26,Growth,Paid Search,0
+760,T0147,churn,2026-03-26,Growth,Organic,0
+1047,T0195,feature_used,2026-03-26,Starter,Paid Search,49
+1848,T0349,signup,2026-03-26,Starter,Organic,49
+1968,T0381,feature_used,2026-03-26,Starter,Paid Search,49
+2117,T0416,signup,2026-03-26,Starter,Paid Search,49
+2292,T0455,feature_used,2026-03-26,Starter,Organic,49
+255,T0063,feature_used,2026-03-27,Starter,Organic,49
+553,T0114,onboarding_complete,2026-03-27,Growth,Organic,199
+851,T0164,feature_used,2026-03-27,Growth,Referral,199
+1676,T0313,feature_used,2026-03-27,Starter,Paid Search,49
+1742,T0329,signup,2026-03-27,Scale,Paid Search,599
+1769,T0336,signup,2026-03-27,Scale,Organic,599
+2319,T0457,feature_used,2026-03-27,Starter,Direct,49
+45,T0010,feature_used,2026-03-28,Starter,Paid Search,49
+401,T0087,feature_used,2026-03-28,Growth,Organic,199
+441,T0093,feature_used,2026-03-28,Starter,Organic,49
+504,T0104,feature_used,2026-03-28,Scale,Paid Search,599
+716,T0141,signup,2026-03-28,Starter,Organic,49
+992,T0185,signup,2026-03-28,Starter,Paid Search,49
+1011,T0188,feature_used,2026-03-28,Starter,Paid Search,49
+1066,T0199,feature_used,2026-03-28,Starter,Referral,49
+1587,T0297,first_key_action,2026-03-28,Starter,Organic,49
+1810,T0343,feature_used,2026-03-28,Growth,Direct,199
+2118,T0416,onboarding_complete,2026-03-28,Starter,Paid Search,49
+2227,T0444,feature_used,2026-03-28,Growth,Direct,199
+2440,T0479,churn,2026-03-28,Starter,Direct,0
+2511,T0493,feature_used,2026-03-28,Growth,Organic,199
+10,T0002,feature_used,2026-03-29,Growth,Paid Search,199
+22,T0004,onboarding_complete,2026-03-29,Starter,Paid Search,49
+310,T0072,feature_used,2026-03-29,Growth,Direct,199
+673,T0135,feature_used,2026-03-29,Starter,Direct,49
+717,T0141,onboarding_complete,2026-03-29,Starter,Organic,49
+732,T0144,feature_used,2026-03-29,Growth,Direct,199
+806,T0159,signup,2026-03-29,Starter,Organic,49
+807,T0159,onboarding_complete,2026-03-29,Starter,Organic,49
+993,T0185,onboarding_complete,2026-03-29,Starter,Paid Search,49
+1179,T0225,feature_used,2026-03-29,Starter,Referral,49
+1459,T0277,feature_used,2026-03-29,Growth,Paid Search,199
+1651,T0308,feature_used,2026-03-29,Starter,Direct,49
+1766,T0334,churn,2026-03-29,Scale,Paid Search,0
+1849,T0349,onboarding_complete,2026-03-29,Starter,Organic,49
+2402,T0476,signup,2026-03-29,Starter,Paid Search,49
+484,T0097,signup,2026-03-30,Growth,Organic,199
+554,T0114,first_key_action,2026-03-30,Growth,Organic,199
+778,T0152,feature_used,2026-03-30,Starter,Organic,49
+924,T0173,feature_used,2026-03-30,Scale,Paid Search,599
+942,T0177,signup,2026-03-30,Growth,Organic,199
+943,T0177,onboarding_complete,2026-03-30,Growth,Organic,199
+1464,T0278,signup,2026-03-30,Growth,Referral,199
+1705,T0321,signup,2026-03-30,Growth,Paid Search,199
+1743,T0329,onboarding_complete,2026-03-30,Scale,Paid Search,599
+1744,T0329,first_key_action,2026-03-30,Scale,Paid Search,599
+1770,T0336,onboarding_complete,2026-03-30,Scale,Organic,599
+1783,T0337,feature_used,2026-03-30,Growth,Referral,199
+1834,T0345,feature_used,2026-03-30,Starter,Paid Search,49
+1969,T0381,churn,2026-03-30,Starter,Paid Search,0
+1976,T0383,feature_used,2026-03-30,Growth,Organic,199
+2282,T0453,churn,2026-03-30,Scale,Organic,0
+2488,T0489,feature_used,2026-03-30,Starter,Referral,49
+23,T0004,first_key_action,2026-03-31,Starter,Paid Search,49
+89,T0020,feature_used,2026-03-31,Starter,Direct,49
+281,T0067,feature_used,2026-03-31,Growth,Direct,199
+808,T0159,first_key_action,2026-03-31,Starter,Organic,49
+1251,T0237,feature_used,2026-03-31,Starter,Referral,49
+1439,T0274,feature_used,2026-03-31,Starter,Organic,49
+1465,T0278,onboarding_complete,2026-03-31,Growth,Referral,199
+1887,T0359,feature_used,2026-03-31,Starter,Paid Search,49
+1987,T0384,churn,2026-03-31,Growth,Paid Search,0
+2136,T0420,feature_used,2026-03-31,Growth,Paid Search,199
+2386,T0471,churn,2026-03-31,Starter,Organic,0
+2403,T0476,onboarding_complete,2026-03-31,Starter,Paid Search,49
+427,T0091,feature_used,2026-04-01,Growth,Direct,199
+792,T0156,feature_used,2026-04-01,Starter,Referral,49
+1236,T0236,feature_used,2026-04-01,Growth,Direct,199
+1575,T0294,feature_used,2026-04-01,Scale,Direct,599
+2202,T0439,feature_used,2026-04-01,Growth,Organic,199
+215,T0053,feature_used,2026-04-02,Scale,Paid Search,599
+466,T0094,feature_used,2026-04-02,Scale,Paid Search,599
+994,T0185,first_key_action,2026-04-02,Starter,Paid Search,49
+1048,T0195,feature_used,2026-04-02,Starter,Paid Search,49
+1706,T0321,onboarding_complete,2026-04-02,Growth,Paid Search,199
+2293,T0455,feature_used,2026-04-02,Starter,Organic,49
+256,T0063,feature_used,2026-04-03,Starter,Organic,49
+852,T0164,feature_used,2026-04-03,Growth,Referral,199
+1677,T0313,feature_used,2026-04-03,Starter,Paid Search,49
+1707,T0321,first_key_action,2026-04-03,Growth,Paid Search,199
+1850,T0349,first_key_action,2026-04-03,Starter,Organic,49
+2320,T0457,feature_used,2026-04-03,Starter,Direct,49
+46,T0010,feature_used,2026-04-04,Starter,Paid Search,49
+402,T0087,feature_used,2026-04-04,Growth,Organic,199
+442,T0093,feature_used,2026-04-04,Starter,Organic,49
+505,T0104,feature_used,2026-04-04,Scale,Paid Search,599
+944,T0177,first_key_action,2026-04-04,Growth,Organic,199
+1012,T0188,feature_used,2026-04-04,Starter,Paid Search,49
+1067,T0199,feature_used,2026-04-04,Starter,Referral,49
+1588,T0297,feature_used,2026-04-04,Starter,Organic,49
+1771,T0336,first_key_action,2026-04-04,Scale,Organic,599
+1811,T0343,feature_used,2026-04-04,Growth,Direct,199
+1835,T0345,churn,2026-04-04,Starter,Paid Search,0
+2228,T0444,feature_used,2026-04-04,Growth,Direct,199
+2404,T0476,first_key_action,2026-04-04,Starter,Paid Search,49
+2512,T0493,feature_used,2026-04-04,Growth,Organic,199
+11,T0002,feature_used,2026-04-05,Growth,Paid Search,199
+24,T0004,churn,2026-04-05,Starter,Paid Search,0
+311,T0072,feature_used,2026-04-05,Growth,Direct,199
+674,T0135,feature_used,2026-04-05,Starter,Direct,49
+733,T0144,feature_used,2026-04-05,Growth,Direct,199
+1180,T0225,feature_used,2026-04-05,Starter,Referral,49
+1252,T0237,churn,2026-04-05,Starter,Referral,0
+1460,T0277,feature_used,2026-04-05,Growth,Paid Search,199
+1652,T0308,feature_used,2026-04-05,Starter,Direct,49
+2294,T0455,churn,2026-04-05,Starter,Organic,0
+555,T0114,feature_used,2026-04-06,Growth,Organic,199
+779,T0152,feature_used,2026-04-06,Starter,Organic,49
+925,T0173,feature_used,2026-04-06,Scale,Paid Search,599
+1708,T0321,churn,2026-04-06,Growth,Paid Search,0
+1745,T0329,feature_used,2026-04-06,Scale,Paid Search,599
+1784,T0337,feature_used,2026-04-06,Growth,Referral,199
+1977,T0383,feature_used,2026-04-06,Growth,Organic,199
+2489,T0489,feature_used,2026-04-06,Starter,Referral,49
+90,T0020,feature_used,2026-04-07,Starter,Direct,49
+282,T0067,feature_used,2026-04-07,Growth,Direct,199
+809,T0159,feature_used,2026-04-07,Starter,Organic,49
+1440,T0274,feature_used,2026-04-07,Starter,Organic,49
+1888,T0359,feature_used,2026-04-07,Starter,Paid Search,49
+2137,T0420,feature_used,2026-04-07,Growth,Paid Search,199
+47,T0010,churn,2026-04-08,Starter,Paid Search,0
+428,T0091,feature_used,2026-04-08,Growth,Direct,199
+793,T0156,feature_used,2026-04-08,Starter,Referral,49
+1237,T0236,feature_used,2026-04-08,Growth,Direct,199
+1576,T0294,feature_used,2026-04-08,Scale,Direct,599
+2203,T0439,feature_used,2026-04-08,Growth,Organic,199
+216,T0053,feature_used,2026-04-09,Scale,Paid Search,599
+467,T0094,feature_used,2026-04-09,Scale,Paid Search,599
+995,T0185,feature_used,2026-04-09,Starter,Paid Search,49
+1049,T0195,feature_used,2026-04-09,Starter,Paid Search,49
+2490,T0489,churn,2026-04-09,Starter,Referral,0
+257,T0063,feature_used,2026-04-10,Starter,Organic,49
+810,T0159,churn,2026-04-10,Starter,Organic,0
+853,T0164,feature_used,2026-04-10,Growth,Referral,199
+1678,T0313,feature_used,2026-04-10,Starter,Paid Search,49
+1851,T0349,feature_used,2026-04-10,Starter,Organic,49
+2321,T0457,feature_used,2026-04-10,Starter,Direct,49
+403,T0087,feature_used,2026-04-11,Growth,Organic,199
+443,T0093,feature_used,2026-04-11,Starter,Organic,49
+506,T0104,feature_used,2026-04-11,Scale,Paid Search,599
+945,T0177,feature_used,2026-04-11,Growth,Organic,199
+1013,T0188,feature_used,2026-04-11,Starter,Paid Search,49
+1068,T0199,churn,2026-04-11,Starter,Referral,0
+1577,T0294,churn,2026-04-11,Scale,Direct,0
+1589,T0297,feature_used,2026-04-11,Starter,Organic,49
+1772,T0336,feature_used,2026-04-11,Scale,Organic,599
+1812,T0343,feature_used,2026-04-11,Growth,Direct,199
+2229,T0444,feature_used,2026-04-11,Growth,Direct,199
+2405,T0476,feature_used,2026-04-11,Starter,Paid Search,49
+2513,T0493,feature_used,2026-04-11,Growth,Organic,199
+12,T0002,feature_used,2026-04-12,Growth,Paid Search,199
+312,T0072,feature_used,2026-04-12,Growth,Direct,199
+675,T0135,feature_used,2026-04-12,Starter,Direct,49
+734,T0144,feature_used,2026-04-12,Growth,Direct,199
+1181,T0225,feature_used,2026-04-12,Starter,Referral,49
+1441,T0274,churn,2026-04-12,Starter,Organic,0
+1461,T0277,feature_used,2026-04-12,Growth,Paid Search,199
+1653,T0308,feature_used,2026-04-12,Starter,Direct,49
+2204,T0439,churn,2026-04-12,Growth,Organic,0
+556,T0114,feature_used,2026-04-13,Growth,Organic,199
+735,T0144,churn,2026-04-13,Growth,Direct,0
+780,T0152,feature_used,2026-04-13,Starter,Organic,49
+926,T0173,feature_used,2026-04-13,Scale,Paid Search,599
+996,T0185,churn,2026-04-13,Starter,Paid Search,0
+1746,T0329,feature_used,2026-04-13,Scale,Paid Search,599
+1785,T0337,feature_used,2026-04-13,Growth,Referral,199
+1978,T0383,feature_used,2026-04-13,Growth,Organic,199
+91,T0020,feature_used,2026-04-14,Starter,Direct,49
+283,T0067,feature_used,2026-04-14,Growth,Direct,199
+1889,T0359,feature_used,2026-04-14,Starter,Paid Search,49
+2138,T0420,feature_used,2026-04-14,Growth,Paid Search,199
+258,T0063,churn,2026-04-15,Starter,Organic,0
+404,T0087,churn,2026-04-15,Growth,Organic,0
+429,T0091,feature_used,2026-04-15,Growth,Direct,199
+794,T0156,feature_used,2026-04-15,Starter,Referral,49
+1238,T0236,feature_used,2026-04-15,Growth,Direct,199
+217,T0053,feature_used,2026-04-16,Scale,Paid Search,599
+468,T0094,feature_used,2026-04-16,Scale,Paid Search,599
+1014,T0188,churn,2026-04-16,Starter,Paid Search,0
+1050,T0195,feature_used,2026-04-16,Starter,Paid Search,49
+854,T0164,feature_used,2026-04-17,Growth,Referral,199
+1679,T0313,feature_used,2026-04-17,Starter,Paid Search,49
+1852,T0349,feature_used,2026-04-17,Starter,Organic,49
+2322,T0457,feature_used,2026-04-17,Starter,Direct,49
+444,T0093,feature_used,2026-04-18,Starter,Organic,49
+507,T0104,feature_used,2026-04-18,Scale,Paid Search,599
+946,T0177,feature_used,2026-04-18,Growth,Organic,199
+1590,T0297,feature_used,2026-04-18,Starter,Organic,49
+1773,T0336,feature_used,2026-04-18,Scale,Organic,599
+1813,T0343,feature_used,2026-04-18,Growth,Direct,199
+2230,T0444,feature_used,2026-04-18,Growth,Direct,199
+2406,T0476,feature_used,2026-04-18,Starter,Paid Search,49
+2514,T0493,feature_used,2026-04-18,Growth,Organic,199
+13,T0002,feature_used,2026-04-19,Growth,Paid Search,199
+313,T0072,feature_used,2026-04-19,Growth,Direct,199
+676,T0135,feature_used,2026-04-19,Starter,Direct,49
+1182,T0225,feature_used,2026-04-19,Starter,Referral,49
+1462,T0277,feature_used,2026-04-19,Growth,Paid Search,199
+1654,T0308,feature_used,2026-04-19,Starter,Direct,49
+557,T0114,feature_used,2026-04-20,Growth,Organic,199
+781,T0152,feature_used,2026-04-20,Starter,Organic,49
+927,T0173,feature_used,2026-04-20,Scale,Paid Search,599
+1747,T0329,feature_used,2026-04-20,Scale,Paid Search,599
+1786,T0337,feature_used,2026-04-20,Growth,Referral,199
+1979,T0383,feature_used,2026-04-20,Growth,Organic,199
+92,T0020,feature_used,2026-04-21,Starter,Direct,49
+284,T0067,feature_used,2026-04-21,Growth,Direct,199
+1890,T0359,feature_used,2026-04-21,Starter,Paid Search,49
+2139,T0420,feature_used,2026-04-21,Growth,Paid Search,199
+430,T0091,feature_used,2026-04-22,Growth,Direct,199
+795,T0156,feature_used,2026-04-22,Starter,Referral,49
+1239,T0236,feature_used,2026-04-22,Growth,Direct,199
+218,T0053,feature_used,2026-04-23,Scale,Paid Search,599
+469,T0094,feature_used,2026-04-23,Scale,Paid Search,599
+1051,T0195,feature_used,2026-04-23,Starter,Paid Search,49
+855,T0164,feature_used,2026-04-24,Growth,Referral,199
+1463,T0277,churn,2026-04-24,Growth,Paid Search,0
+1680,T0313,feature_used,2026-04-24,Starter,Paid Search,49
+1853,T0349,feature_used,2026-04-24,Starter,Organic,49
+2323,T0457,feature_used,2026-04-24,Starter,Direct,49
+445,T0093,feature_used,2026-04-25,Starter,Organic,49
+508,T0104,feature_used,2026-04-25,Scale,Paid Search,599
+782,T0152,churn,2026-04-25,Starter,Organic,0
+947,T0177,feature_used,2026-04-25,Growth,Organic,199
+1591,T0297,feature_used,2026-04-25,Starter,Organic,49
+1774,T0336,feature_used,2026-04-25,Scale,Organic,599
+1814,T0343,feature_used,2026-04-25,Growth,Direct,199
+2231,T0444,feature_used,2026-04-25,Growth,Direct,199
+2407,T0476,feature_used,2026-04-25,Starter,Paid Search,49
+2515,T0493,feature_used,2026-04-25,Growth,Organic,199
+14,T0002,feature_used,2026-04-26,Growth,Paid Search,199
+314,T0072,feature_used,2026-04-26,Growth,Direct,199
+677,T0135,feature_used,2026-04-26,Starter,Direct,49
+1183,T0225,feature_used,2026-04-26,Starter,Referral,49
+1655,T0308,feature_used,2026-04-26,Starter,Direct,49
+558,T0114,feature_used,2026-04-27,Growth,Organic,199
+928,T0173,feature_used,2026-04-27,Scale,Paid Search,599
+1748,T0329,feature_used,2026-04-27,Scale,Paid Search,599
+1787,T0337,feature_used,2026-04-27,Growth,Referral,199
+1980,T0383,feature_used,2026-04-27,Growth,Organic,199
+93,T0020,feature_used,2026-04-28,Starter,Direct,49
+285,T0067,feature_used,2026-04-28,Growth,Direct,199
+1891,T0359,feature_used,2026-04-28,Starter,Paid Search,49
+2140,T0420,feature_used,2026-04-28,Growth,Paid Search,199
+431,T0091,feature_used,2026-04-29,Growth,Direct,199
+796,T0156,feature_used,2026-04-29,Starter,Referral,49
+1052,T0195,churn,2026-04-29,Starter,Paid Search,0
+1240,T0236,feature_used,2026-04-29,Growth,Direct,199
+219,T0053,feature_used,2026-04-30,Scale,Paid Search,599
+470,T0094,feature_used,2026-04-30,Scale,Paid Search,599
+1892,T0359,churn,2026-04-30,Starter,Paid Search,0
+2324,T0457,churn,2026-04-30,Starter,Direct,0
+856,T0164,feature_used,2026-05-01,Growth,Referral,199
+1681,T0313,feature_used,2026-05-01,Starter,Paid Search,49
+1854,T0349,feature_used,2026-05-01,Starter,Organic,49
+1981,T0383,churn,2026-05-01,Growth,Organic,0
+446,T0093,feature_used,2026-05-02,Starter,Organic,49
+509,T0104,feature_used,2026-05-02,Scale,Paid Search,599
+948,T0177,feature_used,2026-05-02,Growth,Organic,199
+1592,T0297,feature_used,2026-05-02,Starter,Organic,49
+1775,T0336,feature_used,2026-05-02,Scale,Organic,599
+1815,T0343,feature_used,2026-05-02,Growth,Direct,199
+1855,T0349,churn,2026-05-02,Starter,Organic,0
+2232,T0444,feature_used,2026-05-02,Growth,Direct,199
+2408,T0476,feature_used,2026-05-02,Starter,Paid Search,49
+2516,T0493,feature_used,2026-05-02,Growth,Organic,199
+15,T0002,feature_used,2026-05-03,Growth,Paid Search,199
+315,T0072,feature_used,2026-05-03,Growth,Direct,199
+678,T0135,feature_used,2026-05-03,Starter,Direct,49
+1184,T0225,feature_used,2026-05-03,Starter,Referral,49
+1656,T0308,feature_used,2026-05-03,Starter,Direct,49
+559,T0114,feature_used,2026-05-04,Growth,Organic,199
+929,T0173,feature_used,2026-05-04,Scale,Paid Search,599
+1749,T0329,feature_used,2026-05-04,Scale,Paid Search,599
+1788,T0337,feature_used,2026-05-04,Growth,Referral,199
+94,T0020,feature_used,2026-05-05,Starter,Direct,49
+286,T0067,feature_used,2026-05-05,Growth,Direct,199
+2141,T0420,feature_used,2026-05-05,Growth,Paid Search,199
+432,T0091,feature_used,2026-05-06,Growth,Direct,199
+797,T0156,feature_used,2026-05-06,Starter,Referral,49
+1241,T0236,feature_used,2026-05-06,Growth,Direct,199
+220,T0053,feature_used,2026-05-07,Scale,Paid Search,599
+471,T0094,feature_used,2026-05-07,Scale,Paid Search,599
+798,T0156,churn,2026-05-07,Starter,Referral,0
+1789,T0337,churn,2026-05-07,Growth,Referral,0
+857,T0164,feature_used,2026-05-08,Growth,Referral,199
+1682,T0313,feature_used,2026-05-08,Starter,Paid Search,49
+447,T0093,feature_used,2026-05-09,Starter,Organic,49
+510,T0104,feature_used,2026-05-09,Scale,Paid Search,599
+949,T0177,feature_used,2026-05-09,Growth,Organic,199
+1593,T0297,feature_used,2026-05-09,Starter,Organic,49
+1776,T0336,churn,2026-05-09,Scale,Organic,0
+1816,T0343,feature_used,2026-05-09,Growth,Direct,199
+2233,T0444,churn,2026-05-09,Growth,Direct,0
+2409,T0476,feature_used,2026-05-09,Starter,Paid Search,49
+2517,T0493,feature_used,2026-05-09,Growth,Organic,199
+16,T0002,feature_used,2026-05-10,Growth,Paid Search,199
+316,T0072,feature_used,2026-05-10,Growth,Direct,199
+679,T0135,feature_used,2026-05-10,Starter,Direct,49
+1185,T0225,feature_used,2026-05-10,Starter,Referral,49
+1657,T0308,feature_used,2026-05-10,Starter,Direct,49
+560,T0114,feature_used,2026-05-11,Growth,Organic,199
+930,T0173,feature_used,2026-05-11,Scale,Paid Search,599
+1750,T0329,feature_used,2026-05-11,Scale,Paid Search,599
+95,T0020,feature_used,2026-05-12,Starter,Direct,49
+287,T0067,feature_used,2026-05-12,Growth,Direct,199
+2142,T0420,feature_used,2026-05-12,Growth,Paid Search,199
+433,T0091,feature_used,2026-05-13,Growth,Direct,199
+1242,T0236,feature_used,2026-05-13,Growth,Direct,199
+221,T0053,feature_used,2026-05-14,Scale,Paid Search,599
+472,T0094,feature_used,2026-05-14,Scale,Paid Search,599
+858,T0164,feature_used,2026-05-15,Growth,Referral,199
+1683,T0313,feature_used,2026-05-15,Starter,Paid Search,49
+448,T0093,feature_used,2026-05-16,Starter,Organic,49
+511,T0104,feature_used,2026-05-16,Scale,Paid Search,599
+950,T0177,feature_used,2026-05-16,Growth,Organic,199
+1594,T0297,feature_used,2026-05-16,Starter,Organic,49
+1684,T0313,churn,2026-05-16,Starter,Paid Search,0
+1817,T0343,feature_used,2026-05-16,Growth,Direct,199
+2410,T0476,feature_used,2026-05-16,Starter,Paid Search,49
+2518,T0493,feature_used,2026-05-16,Growth,Organic,199
+17,T0002,feature_used,2026-05-17,Growth,Paid Search,199
+317,T0072,feature_used,2026-05-17,Growth,Direct,199
+680,T0135,feature_used,2026-05-17,Starter,Direct,49
+1186,T0225,feature_used,2026-05-17,Starter,Referral,49
+1658,T0308,feature_used,2026-05-17,Starter,Direct,49
+2411,T0476,churn,2026-05-17,Starter,Paid Search,0
+561,T0114,feature_used,2026-05-18,Growth,Organic,199
+931,T0173,feature_used,2026-05-18,Scale,Paid Search,599
+1187,T0225,churn,2026-05-18,Starter,Referral,0
+1751,T0329,feature_used,2026-05-18,Scale,Paid Search,599
+96,T0020,feature_used,2026-05-19,Starter,Direct,49
+288,T0067,feature_used,2026-05-19,Growth,Direct,199
+859,T0164,churn,2026-05-19,Growth,Referral,0
+2143,T0420,feature_used,2026-05-19,Growth,Paid Search,199
+434,T0091,feature_used,2026-05-20,Growth,Direct,199
+1243,T0236,feature_used,2026-05-20,Growth,Direct,199
+222,T0053,feature_used,2026-05-21,Scale,Paid Search,599
+473,T0094,feature_used,2026-05-21,Scale,Paid Search,599
+1595,T0297,churn,2026-05-21,Starter,Organic,0
+289,T0067,churn,2026-05-22,Growth,Direct,0
+449,T0093,feature_used,2026-05-23,Starter,Organic,49
+512,T0104,feature_used,2026-05-23,Scale,Paid Search,599
+951,T0177,feature_used,2026-05-23,Growth,Organic,199
+1818,T0343,feature_used,2026-05-23,Growth,Direct,199
+2519,T0493,feature_used,2026-05-23,Growth,Organic,199
+18,T0002,feature_used,2026-05-24,Growth,Paid Search,199
+318,T0072,feature_used,2026-05-24,Growth,Direct,199
+450,T0093,churn,2026-05-24,Starter,Organic,0
+681,T0135,feature_used,2026-05-24,Starter,Direct,49
+932,T0173,churn,2026-05-24,Scale,Paid Search,0
+1659,T0308,feature_used,2026-05-24,Starter,Direct,49
+562,T0114,feature_used,2026-05-25,Growth,Organic,199
+1752,T0329,feature_used,2026-05-25,Scale,Paid Search,599
+97,T0020,feature_used,2026-05-26,Starter,Direct,49
+2144,T0420,feature_used,2026-05-26,Growth,Paid Search,199
+435,T0091,feature_used,2026-05-27,Growth,Direct,199
+1244,T0236,feature_used,2026-05-27,Growth,Direct,199
+223,T0053,feature_used,2026-05-28,Scale,Paid Search,599
+474,T0094,feature_used,2026-05-28,Scale,Paid Search,599
